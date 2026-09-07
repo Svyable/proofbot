@@ -41,7 +41,7 @@ problems/erdos/     Erdős problem stubs (statement + status + review pointers)
 problems/other/     Additional question sets
 reviews/            Completed convert / forward / reverse packages
 templates/          New problem + full review package templates
-docs/METHOD.md      Workflow and verdict vocabulary
+docs/               Public Pages site (index.html) + METHOD.md
 AGENTS.md           Rules for ProofBot and collaborators
 ```
 
@@ -52,6 +52,20 @@ AGENTS.md           Rules for ProofBot and collaborators
 3. Copy `templates/review-package.md` into `reviews/<problem-id>/`.
 4. Run convert → forward → reverse; fill the ledgers without inventing support.
 5. Escalate any “solved” claim to a human before publishing.
+
+## Website
+
+Public landing site lives in [`docs/`](docs/) (GitHub Pages).
+
+**Enable Pages (one-time):** GitHub → **Settings** → **Pages** → Build and deployment → Source **Deploy from a branch** → Branch **`main`** / folder **`/docs`** → Save.
+
+The site will be at `https://svyable.github.io/proofbot/` once the repository is public (or with GitHub Pro private Pages).
+
+**Local preview:** open `docs/index.html` in a browser, or from the repo root:
+
+```bash
+python -m http.server 8080 --directory docs
+```
 
 ## Status
 
