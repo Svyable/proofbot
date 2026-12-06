@@ -69,7 +69,8 @@ All pass `scripts/check_draft.sh` (upstream linters, `--wfail`, axiom dump) in C
 |---|---|
 | Kervaire–Laudenbach | FC PR #7763 |
 | Thompson's group F amenability | FC PR #7748 open |
-| Kaplansky, bounded Burnside, hyperbolic groups residually finite, sofic groups | already in FC (see `drafts/formal-conjectures/topology-group-theory/README.md`) |
+| Kaplansky, bounded Burnside, hyperbolic groups residually finite | already in FC (see `drafts/formal-conjectures/topology-group-theory/README.md`) |
+| Sofic groups (every group sofic?) | excluded on Chief of Staff's instruction as upstream/claimed; not separately dup-checked here |
 | Smooth 4D Poincaré | FC (dup-check UPSTREAM) and PaperLib `SmoothFourDimensionalPoincareConjecture` |
 | Andrews–Curtis (main) | FC `Wikipedia/AndrewsCurtis.lean`, PaperLib `GroupTheory/Presentation/AndrewsCurtis.lean` |
 | Property R (knots), Gabai's theorem | TauCeti `HasPropertyR`, `GabaiPropertyRTheorem` |
