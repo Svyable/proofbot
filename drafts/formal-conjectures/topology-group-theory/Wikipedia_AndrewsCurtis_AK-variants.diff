@@ -1,0 +1,61 @@
+diff --git a/FormalConjectures/Wikipedia/AndrewsCurtis.lean b/FormalConjectures/Wikipedia/AndrewsCurtis.lean
+index 67a5b1b..36c08f5 100644
+--- a/FormalConjectures/Wikipedia/AndrewsCurtis.lean
++++ b/FormalConjectures/Wikipedia/AndrewsCurtis.lean
+@@ -28,6 +28,11 @@ References:
+ * [Wikipedia, Andrews-Curtis conjecture](https://en.wikipedia.org/wiki/Andrews%E2%80%93Curtis_conjecture)
+ * [A. D. Myasnikov, A. G. Myasnikov and V. Shpilrain,
+   *On the Andrews-Curtis equivalence*](https://arxiv.org/abs/math/0302080)
++* S. Akbulut and R. Kirby, *A potential smooth counterexample in dimension 4 to the Poincaré
++  conjecture, the Schoenflies conjecture, and the Andrews-Curtis conjecture*, Topology **24**
++  (1985), 375–390, [doi:10.1016/0040-9383(85)90010-2](https://doi.org/10.1016/0040-9383(85)90010-2)
++* [A. Shehper et al., *What makes math problems hard for reinforcement learning: a case
++  study*](https://arxiv.org/abs/2408.15332)
+ -/
+ 
+ @[expose] public section
+@@ -79,4 +84,44 @@ theorem andrews_curtis_conjecture (n : ℕ) (r : RelatorTuple n)
+     Equivalent r (standardRelators n) := by
+   sorry
+ 
++/--
++The Akbulut-Kirby relator pair $\mathrm{AK}(n)$, from the balanced presentation
++$\langle x, y \mid x^n = y^{n+1}, xyx = yxy \rangle$ of the trivial group.
++The relations are written as the relators $x^n y^{-(n+1)}$ and $xyx(yxy)^{-1}$.
++-/
++def akbulutKirby (n : ℕ) : RelatorTuple 2 :=
++  ![FreeGroup.of 0 ^ n * (FreeGroup.of 1 ^ (n + 1))⁻¹,
++    FreeGroup.of 0 * FreeGroup.of 1 * FreeGroup.of 0 *
++      (FreeGroup.of 1 * FreeGroup.of 0 * FreeGroup.of 1)⁻¹]
++
++/--
++Is the Akbulut-Kirby presentation $\mathrm{AK}(3) = \langle x, y \mid x^3 = y^4, xyx = yxy \rangle$
++Andrews-Curtis equivalent to the standard presentation?
++
++$\mathrm{AK}(n)$ for $n \ge 3$ is a well-known family of potential counterexamples. Shehper et al.
++describe $\mathrm{AK}(3)$ as the shortest presentation, up to AC-equivalence, that resists all
++attempts at length reduction.
++-/
++@[category research open, question, AMS 20 57]
++theorem andrews_curtis_conjecture.variants.akbulut_kirby_three :
++    Equivalent (akbulutKirby 3) (standardRelators 2) := by
++  sorry
++
++/--
++Is every Akbulut-Kirby presentation $\mathrm{AK}(n)$ with $n \ge 3$ Andrews-Curtis equivalent to
++the standard presentation?
++-/
++@[category research open, question, AMS 20 57]
++theorem andrews_curtis_conjecture.variants.akbulut_kirby :
++    ∀ n ≥ 3, Equivalent (akbulutKirby n) (standardRelators 2) := by
++  sorry
++
++/--
++$\mathrm{AK}(2)$ is Andrews-Curtis trivial. Shehper et al. attribute this to Miasnikov (2003).
++-/
++@[category research solved, AMS 20 57]
++theorem andrews_curtis_conjecture.variants.akbulut_kirby_two :
++    Equivalent (akbulutKirby 2) (standardRelators 2) := by
++  sorry
++
+ end AndrewsCurtis
