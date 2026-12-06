@@ -1,0 +1,34 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Gordon Luecke",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/PropertyP/Basic.lean",
+     "line": 12,
+     "text": "# Foundations for Property P and Gordon–Luecke (under standard Lean axioms)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/DehnSurgery/UnknotCosmetic.lean",
+     "line": 444,
+     "text": "(Gordon–Luecke unknot case).** A matrix-isotopic Dehn filling",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 2,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

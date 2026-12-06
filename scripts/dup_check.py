@@ -8,6 +8,8 @@ en-dashes in a keyword match each other, so "slice ribbon" also finds SliceRibbo
   1. a local formal-conjectures checkout: file paths and file contents of
      FormalConjectures/ and FormalConjecturesForMathlib/;
   2. a local formal-papers checkout (optional, sparse PaperLib/ is enough): paths and contents;
+     plus any --extra trees, e.g. TauCeti (PaperLib's upstream dependency, which already holds
+     conjecture predicates such as CosmeticSurgeryConjecture and ZeemanConjecture);
   3. `gh search prs` and `gh search issues` on google-deepmind/formal-conjectures
      (open and closed) and, with --fp-prs, on google-deepmind/formal-papers.
 
@@ -62,12 +64,16 @@ def grep_tree(base: pathlib.Path, subdirs: list[str], rx: re.Pattern, limit: int
         return [], [], 0
     rg = shutil.which("rg")
     if rg:
-        p = subprocess.run([rg, "-n", "-i", "-m", "1", "-g", "*.lean", "--no-heading", "-e", rx.pattern,
+        p = subprocess.run([rg, "-n", "-i", "-m", "50", "-g", "*.lean", "--no-heading", "-e", rx.pattern,
                             *map(str, dirs)], capture_output=True, text=True)
+        best: dict[str, dict] = {}  # one hit per file, preferring a declaration line
         for ln in p.stdout.splitlines():
             f, line, text = ln.split(":", 2)
-            content_hits.append({"file": str(pathlib.Path(f).relative_to(base)), "line": int(line),
-                                 "text": text.strip()[:140], "kind": _classify(text)})
+            hit = {"file": str(pathlib.Path(f).relative_to(base)), "line": int(line),
+                   "text": text.strip()[:140], "kind": _classify(text)}
+            if f not in best or (best[f]["kind"] != "decl" and hit["kind"] == "decl"):
+                best[f] = hit
+        content_hits = list(best.values())
         p = subprocess.run([rg, "--files", "-g", "*.lean", *map(str, dirs)], capture_output=True, text=True)
         path_hits = [str(pathlib.Path(f).relative_to(base)) for f in p.stdout.splitlines()
                      if rx.search(str(pathlib.Path(f).relative_to(base)))]
@@ -78,12 +84,11 @@ def grep_tree(base: pathlib.Path, subdirs: list[str], rx: re.Pattern, limit: int
                 if rx.search(rel):
                     path_hits.append(rel)
                 txt = f.read_text(encoding="utf-8", errors="ignore")
-                m = rx.search(txt)
-                if m:
-                    line = txt.count("\n", 0, m.start()) + 1
-                    text = txt.splitlines()[line - 1]
-                    content_hits.append({"file": rel, "line": line, "text": text.strip()[:140],
-                                         "kind": _classify(text)})
+                hits = [(i, ln) for i, ln in enumerate(txt.splitlines(), 1) if rx.search(ln)]
+                if hits:
+                    i, ln = next(((i, ln) for i, ln in hits if _classify(ln) == "decl"), hits[0])
+                    content_hits.append({"file": rel, "line": i, "text": ln.strip()[:140],
+                                         "kind": _classify(ln)})
     content_hits.sort(key=lambda c: (c["kind"] != "decl", c["file"]))
     return sorted(set(path_hits))[:limit], content_hits[:limit], len(content_hits)
 
@@ -109,6 +114,9 @@ def main() -> int:
     ap.add_argument("--fc", help="formal-conjectures checkout")
     ap.add_argument("--fp", default=os.environ.get("FORMAL_PAPERS_DIR"), help="formal-papers checkout")
     ap.add_argument("--fp-prs", action="store_true", help="also search formal-papers PRs/issues")
+    ap.add_argument("--extra", action="append", default=[p for p in [os.environ.get("TAUCETI_DIR")] if p],
+                    help="extra Lean source tree to grep (repeatable), e.g. a TauCeti checkout "
+                         "(PaperLib's upstream dependency; also $TAUCETI_DIR)")
     ap.add_argument("--no-gh", action="store_true", help="skip GitHub searches (offline)")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
@@ -131,6 +139,10 @@ def main() -> int:
             r["errors"].append("no formal-conjectures checkout found")
         if fp and fp.exists():
             r["fp_paths"], r["fp_content"], r["fp_content_total"] = grep_tree(fp, ["PaperLib"], rx)
+        for ex in map(pathlib.Path, a.extra):
+            ps, cs, _ = grep_tree(ex.parent, [ex.name], rx)
+            r["fp_paths"] += ps
+            r["fp_content"] += cs
         if not a.no_gh:
             repos = [FC_REPO] + ([FP_REPO] if a.fp_prs else [])
             for repo in repos:

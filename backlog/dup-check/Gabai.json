@@ -1,0 +1,70 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Gabai",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/Dynamics/Circle/ConvergenceGroup.lean",
+     "line": 96,
+     "text": "- D. Gabai, *Convergence groups are Fuchsian groups*, Ann. of Math. (2) **136** (1992), no. 3,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Geometry/Hyperbolic/TubeGeometry.lean",
+     "line": 45,
+     "text": "* David Gabai, G. Robert Meyerhoff, and Nathaniel Thurston, *Homotopy hyperbolic 3-manifolds are",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Riemannian/Hyperbolic/Weeks.lean",
+     "line": 77,
+     "text": "def GabaiMeyerhoffMilleyTheorem : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/LowDimTopology/DehnSurgery/NontrivialKnot.lean",
+     "line": 223,
+     "text": "def GabaiPropertyRTheorem : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/LowDimTopology/DehnSurgery/ZeroSurgeryGenus.lean",
+     "line": 13,
+     "text": "# Gabai's theorem on the genus of the zero-surgery",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/Singular/MinimalGenus.lean",
+     "line": 22,
+     "text": "and Gabai proved, that a generator of `H₂(S³₀(K); ℤ) ≅ ℤ` has minimal genus the genus of the knot",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Foliation/EulerClass.lean",
+     "line": 37,
+     "text": "it, and by Gabai it is also the least `-χ` of a singular surface representing it, so merely",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/SeifertSurface/Basic.lean",
+     "line": 23,
+     "text": "conjecture on the `0`-surgery `S³₀(K)` (Kirby's problem 1.41 (B)), answered by Gabai.",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 2,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

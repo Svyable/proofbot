@@ -1,0 +1,40 @@
+{
+ "overall": "MENTIONED",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Wall D2",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/AlgebraicTopology/CellComplex/D2Complex/Basic.lean",
+     "line": 202,
+     "text": "section WallD2Complex",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/CellComplex/D2Complex/Dyer.lean",
+     "line": 36,
+     "text": "* $X$ is a Wall D2 complex (`TauCeti.IsD2Complex X`), because the boundary",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/CellComplex/D2Complex/MultiCell.lean",
+     "line": 36,
+     "text": "* $X$ is a Wall D2 complex (`TauCeti.IsD2Complex X`), because $\\partial_3 : C_3(\\widetilde X) \\to",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 3,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "MENTIONED"
+  }
+ ]
+}

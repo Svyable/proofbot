@@ -1,0 +1,28 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "torus knot unknotting",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/MurasugiNakanishiBounds.lean",
+     "line": 18,
+     "text": "# Exact Torus-Knot Unknotting Formula `u(T(2, 2k + 1)) = k`",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 1,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

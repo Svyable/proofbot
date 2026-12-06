@@ -1,0 +1,120 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "volume conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/Analysis/Kakeya/BasicExt.lean",
+     "line": 785,
+     "text": "def KakeyaVolumeConjectureAt (n : ℕ) : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Kakeya/DirSeparation.lean",
+     "line": 485,
+     "text": "theorem kakeyaVolumeConjectureAt_of_hasConvexWolffKakeyaAt {n : ℕ} (h : HasConvexWolffKakeyaAt n) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Kakeya/Multiscale.lean",
+     "line": 436,
+     "text": "theorem kakeyaVolumeConjectureAt_of_kakeyaCriticalBeta_eq_zero {n : ℕ}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Kakeya/PlanarL2.lean",
+     "line": 509,
+     "text": "theorem kakeyaVolumeConjectureAt_two : KakeyaVolumeConjectureAt 2 :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Kakeya/WangZahl.lean",
+     "line": 44,
+     "text": "theorem kakeyaVolumeConjectureAt_three_of_convexWolff (h : HasConvexWolffKakeyaAt 3) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/Symplectic/ConvexCapacity.lean",
+     "line": 218,
+     "text": "theorem symmetricMahlerConjecture_of_viterboVolumeConjecture {n : ℕ} [NeZero n]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/SymplecticFloer/SymplecticCapacity.lean",
+     "line": 1034,
+     "text": "def ViterboVolumeConjectureFor (n : ℕ) [NeZero n]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/RadonTransform/RadicalPolynomial.lean",
+     "line": 507,
+     "text": "/-- **Radical-polynomial sectional volume conjecture** in dimension $n$: every compact connected",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 8,
+   "prs": [
+    {
+     "number": 7921,
+     "state": "open",
+     "title": "feat(Wikipedia/EhrhartVolumeConjecture): add the Ehrhart volume conjecture",
+     "updatedAt": "2026-12-01T21:48:55Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/7921",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 6926,
+     "state": "open",
+     "title": "Formalize Kalai's full flag conjecture and mark it as solved",
+     "updatedAt": "2026-12-01T21:50:08Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/6926",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 7150,
+     "state": "closed",
+     "title": "feat(Paper): add Petty's projection-volume inequality",
+     "updatedAt": "2026-11-15T16:55:24Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/7150",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [
+    {
+     "number": 4680,
+     "state": "open",
+     "title": "Ehrhart's volume conjecture",
+     "updatedAt": "2026-11-12T04:50:04Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/4680",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 2190,
+     "state": "open",
+     "title": "Volume Conjecture",
+     "updatedAt": "2026-02-06T19:45:52Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2190",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 7145,
+     "state": "open",
+     "title": "Add Petty's unpolarized projection-volume inequality",
+     "updatedAt": "2026-10-11T16:15:33Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/7145",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

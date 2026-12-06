@@ -1,0 +1,324 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Property R",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/ModelTheory/Stability/ShelahOrderPropertyRank/OrderPropertyRank.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Algebra/Quandle/Legendrian.lean",
+     "line": 577,
+     "text": "abbrev invProp : ObjectProperty RackCat.{u} := fun R ↦ Rack.IsInvolutory R",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Universal/Amalgamation/Defs.lean",
+     "line": 1045,
+     "text": "theorem not_hasTransferableInjectionsProperty_ringClass :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/VectorLattice/Band.lean",
+     "line": 809,
+     "text": "theorem hasPrincipalProjectionProperty_real : HasPrincipalProjectionProperty ℝ :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/VectorLattice/Projection.lean",
+     "line": 1013,
+     "text": "theorem hasProjectionProperty_real : HasProjectionProperty ℝ :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/AbelianVariety/IntegralNeronModels.lean",
+     "line": 723,
+     "text": "theorem isCommMonObj {e} (h : HasNeronMappingProperty R K A 𝓝 e) : IsCommMonObj 𝓝.X := h.1",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/AffineGroupScheme/ReductiveTaxonomy.lean",
+     "line": 416,
+     "text": "theorem not_torusAffineGroupSchemeProperty_rootsOfUnityTwo_rat :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/FormalScheme/Affine.lean",
+     "line": 71,
+     "text": "def isAdic : ObjectProperty _root_.TopCommRingCat.{u} :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/GoodQueryLocally/Stalkwise.lean",
+     "line": 230,
+     "text": "theorem stalkwiseObjectProperty_respectsOpenImmersion (L : ObjectProperty CommRingCat.{u})",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/Disk/Cofibration.lean",
+     "line": 305,
+     "text": "theorem hasHomotopyExtensionProperty_range_diskBoundaryInclusion (n : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/FundamentalGroup/Graph.lean",
+     "line": 527,
+     "text": "private theorem hasHomotopyExtensionProperty_range_realizationMap {V : Type*}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/Quasicategory/RelativeSlice.lean",
+     "line": 257,
+     "text": "theorem coslice.hasLiftingProperty_restrictionMap_horn_ι (p : X ⟶ S) [InnerFibration p]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/Reedy/Orthogonal.lean",
+     "line": 262,
+     "text": "theorem hasOfPostcompProperty_right (r : ReedyStructure W₁ W₂ α) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/Domination.lean",
+     "line": 679,
+     "text": "private lemma hasHomotopyExtensionProperty_range_linkToClosedStar [DecidableEq ι]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/HomotopyNerve.lean",
+     "line": 88,
+     "text": "private lemma hasHomotopyExtensionProperty_range_diskBoundaryInclusion (n : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/OpenNerveHomotopy/General.lean",
+     "line": 171,
+     "text": "private lemma hasHomotopyExtensionProperty_range_diskBoundaryInclusion (n : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/OpenNerveHomotopy/ReplacementSpace.lean",
+     "line": 147,
+     "text": "theorem hasHomotopyExtensionProperty_range_sigmaMap {J : Type u} {X Y : J → TopCat.{u}}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialSet/RealizationCW.lean",
+     "line": 304,
+     "text": "theorem hasHomotopyExtensionProperty_range_toTop_map_of_mono {X Y : SSet.{u}} (i : X ⟶ Y)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/AnalyticOMinimality/ExpValuation.lean",
+     "line": 805,
+     "text": "public theorem valuation_property_rexp {M K : Type*}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Approximation/SparseRecovery/MeasurementLowerBound.lean",
+     "line": 296,
+     "text": "private lemma hasFiniteNullSpaceProperty_reindex {m n M N : Type*}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Approximation/SparseRecovery/NullSpaceProperty.lean",
+     "line": 611,
+     "text": "theorem hasNullSpaceProperty_redundantL1WitnessOp_nine :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Asymptotics/BaireFinitePart.lean",
+     "line": 573,
+     "text": "theorem hasMaxActiveExponentProperty_rpow_comp [BaireSpace X]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/BallCovering/Defs.lean",
+     "line": 766,
+     "text": "theorem hasUniformBallCoveringProperty_rclike (𝕜 : Type*) [RCLike 𝕜] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/BanachLattice/Operators/LimitedSets.lean",
+     "line": 847,
+     "text": "theorem hasBourgainDiestelProperty_real : HasBourgainDiestelProperty ℝ ℝ :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/FixedPoint/SchaeferRetraction.lean",
+     "line": 414,
+     "text": "theorem hasSchauderFixedPointProperty_real : HasSchauderFixedPointProperty ℝ :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/ModularSpace/Basic.lean",
+     "line": 747,
+     "text": "theorem hasFatouProperty_restrictSpace_iff (ρ : FunctionModular 𝕜 Y) :",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Analysis/Normed/Module/ApproximationProperty/TensorProduct.lean",
+     "line": 130,
+     "text": "theorem eq_zero_of_hasApproximationProperty_right (hF : HasApproximationProperty 𝕜 F)",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Combinatorics/SimpleGraph/ExtensionProperty.lean",
+     "line": 102,
+     "text": "theorem hasExtensionProperty_radoGraph : radoGraph.HasExtensionProperty := by",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/EmbeddedArc.lean",
+     "line": 106,
+     "text": "theorem exists_isClosedEmbedding_hasHomotopyExtensionProperty_range [Nonempty M]",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Morse/Deformation/Cofibration.lean",
+     "line": 99,
+     "text": "theorem hasHomotopyExtensionProperty_range_sublevelInclusion (hf : ContMDiff I 𝓘(ℝ) ∞ f)",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/LowDimTopology/DehnSurgery/NontrivialKnot.lean",
+     "line": 15,
+     "text": "# Surgery on nontrivial knots: Property P and Property R",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/CWComplex/Classical/Pushout.lean",
+     "line": 107,
+     "text": "theorem hasHomotopyExtensionProperty_range_relCWBaseInclusion :",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Homotopy/Extension/CWComplex.lean",
+     "line": 165,
+     "text": "theorem hasHomotopyExtensionProperty_range_of_coe_map_eq {W Y : Type*} [TopologicalSpace W]",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Homotopy/Extension/MappingCylinder.lean",
+     "line": 210,
+     "text": "theorem hasHomotopyExtensionProperty_range_incl :",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Homotopy/Extension/Pushout.lean",
+     "line": 103,
+     "text": "theorem hasHomotopyExtensionProperty_range_inr (h : IsPushout i a j k) (hi : IsEmbedding i)",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Homotopy/Extension/Sublevel.lean",
+     "line": 166,
+     "text": "theorem hasHomotopyExtensionProperty_range_sublevelInclusion_of_apply_eq_sub {c : ℝ}",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Homotopy/HurewiczFibration/LocallyTrivial.lean",
+     "line": 79,
+     "text": "theorem hasHomotopyLiftingProperty_restrictPreimage (e : Trivialization F p) (A : Type w)",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/Borel/Over.lean",
+     "line": 135,
+     "text": "((smoothCommHopfAlgProperty R).prop_of_iso (CommHopfAlgCat.quotientIsoOfIso e J).symm",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/DiagonalizableGroup/Centralizer/Smooth.lean",
+     "line": 325,
+     "text": "smoothCommHopfAlgProperty R",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/Dynamic/ClosedImmersion/Unipotent.lean",
+     "line": 119,
+     "text": "(hZ : smoothCommHopfAlgProperty R (CommHopfAlgCat.quotient H I)) :",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/Dynamic/Smooth.lean",
+     "line": 215,
+     "text": "smoothCommHopfAlgProperty R",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/Dynamic/Unipotent/KernelCentralizer.lean",
+     "line": 132,
+     "text": "smoothCommHopfAlgProperty R",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/FiniteType/CommHopfAlgCat.lean",
+     "line": 60,
+     "text": "finiteTypeCommHopfAlgProperty R H ↔ Algebra.FiniteType R H :=",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/Fppf/Quotient/Homogeneous/Basic.lean",
+     "line": 229,
+     "text": "/-- The presheaf universal property restricts a map along the coset projection. -/",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Dynamic/Weight/Levi/SemidirectProduct.lean",
+     "line": 413,
+     "text": "(hU : smoothCommHopfAlgProperty R (weightUnipotentCoordinateHopfAlgebra R w))",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Dynamic/Weight/Parabolic/Geometry.lean",
+     "line": 58,
+     "text": "smoothCommHopfAlgProperty R (weightParabolicCoordinateHopfAlgebra R w) := by",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/UpperTriangular/SmoothConnected.lean",
+     "line": 48,
+     "text": "smoothCommHopfAlgProperty R (coordinateHopfAlgebra R n) :=",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/GeneralLinear/Weight/Unipotent/Geometry.lean",
+     "line": 28,
+     "text": "unipotence theorem will supply the remaining property required of the unipotent factor in the",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/HopfIdeal/FixedPoint.lean",
+     "line": 168,
+     "text": "(hH : smoothCommHopfAlgProperty R H) (ρ : Θ →* CategoryTheory.Aut H)",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/HopfIdeal/Quotient/Kernel/Composite.lean",
+     "line": 141,
+     "text": "kernelCompositeMap_property RingHom.FaithfullyFlat.isStableUnderBaseChange",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/ProjectiveGeneralLinear/DiagonalTorus/Maximal.lean",
+     "line": 85,
+     "text": "splitTorusCommHopfAlgProperty R",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 173,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}
