@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Svyable/proofbot/schemas/claim-ledger.schema.json",
+  "title": "ProofBot claim ledger",
+  "description": "Machine-readable twin of the ledger.md table in docs/METHOD-UPGRADE.md section B. One row per atomic claim. Verdict lines in dossiers may rest only on VERIFIED-* rows; DERIVED rows need human review; anything resting on OpenAI family 381 carries COND-OAI381 and, in Lean, becomes an explicit Prop hypothesis.",
+  "type": "object",
+  "required": ["schema_version", "ledger_id", "subject", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "ledger_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+    "subject": {"type": "string", "description": "Problem or dossier this ledger belongs to."},
+    "updated": {"type": "string", "format": "date"},
+    "claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}}
+  },
+  "$defs": {
+    "status": {
+      "enum": ["VERIFIED", "VERIFIED-PRIMARY", "VERIFIED-COMPUTE", "VERIFIED-LEAN", "DERIVED", "CLAIMED-PREPRINT", "COND-OAI381", "CANDIDATE-PENDING-HUMAN", "REACTION", "UNREAD", "UNVERIFIED", "UNVERIFIED-NUMERIC", "WITHDRAWN"],
+      "description": "VERIFIED-PRIMARY: read in the primary source this session. VERIFIED-COMPUTE: reproduced, certificate accepted by cert_check.py. VERIFIED-LEAN: lake build passed on our machine and #print axioms shows only standard axioms (+ declared megatheorems). VERIFIED: generic verified (prefer a specific VERIFIED-* tag). DERIVED: our own argument (needs human review). CLAIMED-PREPRINT: unrefereed, unchecked. COND-OAI381: holds only if OpenAI family 381 is correct. CANDIDATE-PENDING-HUMAN: a possible counterexample/new result that must not be announced before human expert review. REACTION: opinion, never evidence. UNREAD/UNVERIFIED: explicitly unchecked. UNVERIFIED-NUMERIC: floating point only. WITHDRAWN: retracted; keep the row."
+    },
+    "source": {
+      "type": "object",
+      "required": ["kind", "ref"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["paper", "preprint", "book", "repo-file", "web", "certificate", "lean", "erratum", "other"]},
+        "ref": {"type": "string", "description": "DOI, arXiv id + version, URL, or repo path."},
+        "locator": {"type": "string", "description": "Theorem number, page, file:line."},
+        "accessed": {"type": "string", "format": "date"},
+        "refereed": {"type": "boolean"}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": ["id", "statement", "status", "sources", "verifier", "date"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+        "statement": {"type": "string", "minLength": 5, "description": "One sentence."},
+        "status": {"$ref": "#/$defs/status"},
+        "tags": {"type": "array", "items": {"enum": ["COND-OAI381", "CANDIDATE-PENDING-HUMAN", "NEEDS-HUMAN-REVIEW", "NOVELTY-CHECKED", "UPSTREAM-DUP"]}, "uniqueItems": true, "description": "Extra flags orthogonal to status."},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+        "verifier": {
+          "type": "object",
+          "required": ["who", "how"],
+          "additionalProperties": false,
+          "properties": {
+            "who": {"type": "string", "description": "e.g. 'ProofBot (model-assisted)', a human name, 'lake build'."},
+            "how": {"type": "string", "description": "What was actually done to check it."},
+            "certificate": {"type": "string", "description": "Path to a certificate JSON (required for VERIFIED-COMPUTE)."},
+            "lean_report": {"type": "string", "description": "Path to a check_draft.sh JSON report (required for VERIFIED-LEAN)."}
+          }
+        },
+        "depends_on": {"type": "array", "items": {"type": "string"}},
+        "date": {"type": "string", "format": "date"},
+        "history": {"type": "array", "items": {"type": "object", "required": ["date", "change"], "properties": {"date": {"type": "string"}, "change": {"type": "string"}}}}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "VERIFIED-COMPUTE"}}}, "then": {"properties": {"verifier": {"required": ["certificate"]}}}},
+        {"if": {"properties": {"status": {"const": "VERIFIED-LEAN"}}}, "then": {"properties": {"verifier": {"required": ["lean_report"]}}}},
+        {"if": {"properties": {"status": {"enum": ["VERIFIED-PRIMARY", "VERIFIED"]}}}, "then": {"properties": {"sources": {"minItems": 1}}}}
+      ]
+    }
+  }
+}

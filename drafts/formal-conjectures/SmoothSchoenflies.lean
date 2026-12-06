@@ -1,9 +1,5 @@
 /-
-DRAFT — NOT SUBMITTED to google-deepmind/formal-conjectures (prepared by ProofBot, a
-model-assisted artifact; statement not human-reviewed; no claim of resolution).
-
-Copyright 2026 The Formal Conjectures Authors (header kept only so the file mirrors the repo's
-style; licensing of any eventual contribution is the contributor's decision).
+Copyright 2026 The Formal Conjectures Authors.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -23,6 +19,9 @@ public import FormalConjecturesUtil
 
 /-!
 # DRAFT: The smooth Schoenflies problem in dimension 4
+
+*ProofBot note:* DRAFT, not submitted to google-deepmind/formal-conjectures. Model-assisted;
+the statement has not been reviewed by a human topologist and no resolution is claimed.
 
 *Status: open (as understood by ProofBot; see `reviews/4d-topology-triage/05-schoenflies.md`).*
 
