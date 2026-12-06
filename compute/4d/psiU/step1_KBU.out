@@ -1,0 +1,12 @@
+18nh_00000601_0 cert band 7858_0_1 verify True
+  planar True lk [[0, 0], [0, 0]] U crossings 4
+  K-comp iso K_B: True
+  pi1 (0,0): 2 gens []
+18nh_00000601_1 cert band 131b_0_0 verify True
+  planar True lk [[0, 0], [0, 0]] U crossings 4
+  K-comp iso K_B: True
+  pi1 (0,0): 2 gens []
+18nh_00000601_2 cert band 513f_0_1 verify True
+  planar True lk [[0, 0], [0, 0]] U crossings 4
+  K-comp iso K_B: True
+  pi1 (0,0): 2 gens []

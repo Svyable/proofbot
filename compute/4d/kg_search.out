@@ -1,0 +1,13 @@
+diagrams 11 [18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18]
+diagram 1 (18 cr): 1-band results 168; unknot found: False; 20.2s
+diagram 2 (18 cr): 1-band results 209; unknot found: False; 24.1s
+diagram 3 (18 cr): 1-band results 203; unknot found: False; 25.8s
+diagram 4 (18 cr): 1-band results 206; unknot found: False; 24.9s
+diagram 5 (18 cr): 1-band results 201; unknot found: False; 25.3s
+diagram 6 (18 cr): 1-band results 216; unknot found: False; 25.5s
+diagram 7 (18 cr): 1-band results 183; unknot found: False; 23.4s
+diagram 8 (18 cr): 1-band results 167; unknot found: False; 20.3s
+diagram 9 (18 cr): 1-band results 168; unknot found: False; 20.2s
+diagram 10 (18 cr): 1-band results 176; unknot found: False; 20.3s
+diagram 11 (18 cr): 1-band results 209; unknot found: False; 24.1s
+done; diagrams tried 11 elapsed 254.5
