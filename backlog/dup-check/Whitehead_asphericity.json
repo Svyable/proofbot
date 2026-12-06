@@ -1,0 +1,30 @@
+{
+ "overall": "IN-FLIGHT",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Whitehead asphericity",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [],
+   "fp_content_total": 0,
+   "prs": [],
+   "issues": [
+    {
+     "number": 2189,
+     "state": "open",
+     "title": "Whitehead asphericity conjecture",
+     "updatedAt": "2026-02-06T19:24:34Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2189",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "IN-FLIGHT"
+  }
+ ]
+}

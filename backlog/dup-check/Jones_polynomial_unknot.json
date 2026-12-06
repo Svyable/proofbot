@@ -1,0 +1,52 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Jones polynomial unknot",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/JonesPolynomial/DegreeBounds.lean",
+     "line": 620,
+     "text": "rw [OrientedPDCode.jonesPolynomial_unknot] at hj",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/JonesPolynomial/RootOfUnityEvaluations/JonesLinking.lean",
+     "line": 166,
+     "text": "rw [hu, OrientedPDCode.jonesPolynomial_unknot]",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Kauffman/BracketJonesTait/KauffmanJonesSpan.lean",
+     "line": 997,
+     "text": "rw [← eval₂_jonesPolynomial_eq_normalizedJonesLaurent, OrientedPDCode.jonesPolynomial_unknot,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Legendrian/GridJReducedKhovanovInterop/TransposeKhovanovBridge.lean",
+     "line": 791,
+     "text": "(OrientedPDCode.unknotMark o) hU (ZMod 2), OrientedPDCode.jonesPolynomial_unknot o, map_one]",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/PDCode/Jones/Basic.lean",
+     "line": 287,
+     "text": "theorem jonesPolynomial_unknot (orientation : Bool) : (unknot orientation).jonesPolynomial = 1 := by",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 4,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

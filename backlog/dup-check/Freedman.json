@@ -1,0 +1,370 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Freedman",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [
+    {
+     "file": "FormalConjectures/ErdosProblems/781.lean",
+     "line": 77,
+     "text": "theorem erdos_781.variants.brown_erdos_freedman (k : ℕ) (hk : 1 ≤ k) :",
+     "kind": "decl"
+    },
+    {
+     "file": "FormalConjectures/ErdosProblems/782.lean",
+     "line": 25,
+     "text": "- [BEF90] Brown, T. C. and Erdős, P. and Freedman, A. R., _Quasi-progressions and descending",
+     "kind": "mention"
+    }
+   ],
+   "fc_content_total": 2,
+   "fp_paths": [
+    "PaperLib/Probability/Concentration/BernoulliFreedman.lean",
+    "PaperLib/Probability/Concentration/FiniteDoobFreedman.lean",
+    "PaperLib/Probability/Concentration/Martingale/AzumaFreedman.lean",
+    "PaperLib/Probability/Exchangeability/OrthogonalInvariance/SchoenbergFreedman.lean",
+    "PaperLib/Probability/Martingale/ConverseFreedman.lean",
+    "PaperLib/Probability/Martingale/HilbertFreedman.lean",
+    "PaperLib/Probability/Martingale/MatrixFreedman.lean",
+    "TauCeti/KnotTheory/Slice/Freedman.lean",
+    "TauCeti/Probability/Exchangeability/DiaconisFreedman.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Analysis/SequenceSpace/Summability/LacunaryCesaro.lean",
+     "line": 14,
+     "text": "# Strong Cesàro Convergence, Lacunary Sequences, and the Freedman–Sember–Raphael Theorem",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Combinatorics/Words/AdditiveSquare.lean",
+     "line": 20,
+     "text": "# Additive Powers, Additive Squares, and the Brown–Freedman Conjecture",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/FourManifoldClassification.lean",
+     "line": 20,
+     "text": "# Classification of Closed Simply Connected 4-Manifolds (Freedman and Donaldson)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Concentration/BernoulliFreedman.lean",
+     "line": 19,
+     "text": "# Predictable Multiplicative Freedman Inequality for Independent Bernoulli Products",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Concentration/FiniteDoobFreedman.lean",
+     "line": 19,
+     "text": "# Finite-Product Doob–Freedman Concentration and Conditional LLL Averaging",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Concentration/Martingale/AzumaFreedman.lean",
+     "line": 13,
+     "text": "# Azuma–Hoeffding and Sharp Bennett-Rate Freedman Inequalities",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Conditional/SnellEnvelopeDoobMeyer/DoobSnellStopping.lean",
+     "line": 24,
+     "text": "# Discrete Doob Decomposition, Snell Envelope Optimal Stopping, and Azuma–Freedman Bounds",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Exchangeability/OrthogonalInvariance/SchoenbergFreedman.lean",
+     "line": 14,
+     "text": "# Schoenberg--Freedman Scale-Mixture Representation and Finite-Dimensional Sphere Sharpness",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Filtering/BayesStability.lean",
+     "line": 988,
+     "text": "private lemma timeAvg_le_of_freedman_and_drift {S M V α c T L : ℝ}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/Concentration.lean",
+     "line": 10,
+     "text": "# Ville's Maximal Supermartingale Inequality and Freedman's Concentration Bound",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/ConverseFreedman.lean",
+     "line": 19,
+     "text": "# Freedman's Converse Martingale Lower-Tail Inequality",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/DzhaparidzeVanZanten.lean",
+     "line": 257,
+     "text": "theorem fanGramaLiuPhi_le_freedman {l y : ℝ} (hl : 0 ≤ l) (hy : 0 ≤ y) (hly : l * y < 3) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/HilbertFreedman.lean",
+     "line": 16,
+     "text": "# Dimension-Free Hilbert-Space Vector Freedman and Non-Uniform Vector Bernstein Inequalities",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/MatrixFreedman.lean",
+     "line": 14,
+     "text": "# Tropp's Matrix and Vector Freedman Inequalities",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/MatrixMoments.lean",
+     "line": 138,
+     "text": "private lemma freedman_tail_split_le {d_card : ℝ} (hd : 1 ≤ d_card) {v R s r : ℝ}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/Martingale/PinelisBernstein/CoshIncrement.lean",
+     "line": 192,
+     "text": "theorem exp_mul_norm_sub_one_sub_le_freedmanCumulant {R lam : ℝ} (hR : 0 ≤ R) (hlam : 0 ≤ lam)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Statistics/Asymptotic/MartingaleArgmin/Chaining.lean",
+     "line": 12,
+     "text": "# Predictable Truncation, Lenglart Control, and Freedman Dyadic Chaining",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Statistics/Resampling/BootstrapCLT.lean",
+     "line": 403,
+     "text": "private lemma bickelFreedman_ae_boot_aux {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/FourManifoldBounds.lean",
+     "line": 1141,
+     "text": "theorem donaldson_freedman_homeomorph_sphere_four_of_isEven_isDefinite",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/Asymptotics/BlockRecurrence.lean",
+     "line": 49,
+     "text": "* P. Diaconis and D. Freedman, *Iterated Random Functions*, SIAM Review 41 (1999), 45–76,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/SequenceSpace/LacunaryStatistical/Basic.lean",
+     "line": 13,
+     "text": "This module defines Freedman–Sember–Raphael lacunary index sequences (`PaperLib.LacunaryIndexSeq`),",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/SequenceSpace/LacunaryStatistical/Inclusions.lean",
+     "line": 64,
+     "text": "* A. R. Freedman, J. J. Sember, and M. Raphael, *Some Cesàro-Type Summability Spaces*,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/Hypergraph/LinearNibbleConcentration.lean",
+     "line": 4,
+     "text": "public import PaperLib.Probability.Concentration.FiniteDoobFreedman",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/Hypergraph/LinearNibbleSpace.lean",
+     "line": 4,
+     "text": "public import PaperLib.Probability.Concentration.FiniteDoobFreedman",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/HypergraphRegularity/MultipartiteConcentration.lean",
+     "line": 19,
+     "text": "finite independent product Freedman/Bernstein concentration inequality covering Bernoulli,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Slice/Freedman.lean",
+     "line": 12,
+     "text": "# Freedman's theorem: Alexander polynomial one knots are topologically slice",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/Recurrence/InitialState.lean",
+     "line": 12,
+     "text": "# The Diaconis--Freedman representation with a random initial state",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/Homotopy/SimplyConnectedAtInfinity.lean",
+     "line": 27,
+     "text": "Freedman).",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/CategoryTheory/Monoidal/Envelope/Quotient/Basic.lean",
+     "line": 60,
+     "text": "M. H. Freedman, *A magnetic model with a possible Chern–Simons phase*, Comm. Math. Phys. 234",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/CategoryTheory/Monoidal/Envelope/Quotient/Rigid.lean",
+     "line": 29,
+     "text": "category*, appendix to M. H. Freedman, *A magnetic model with a possible Chern–Simons phase*,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/CategoryTheory/Quotient/Braided.lean",
+     "line": 44,
+     "text": "M. H. Freedman, *A magnetic model with a possible Chern–Simons phase*, Comm. Math. Phys. 234",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Combinatorics/Enumerative/ExcursionProcess.lean",
+     "line": 61,
+     "text": "* P. Diaconis and D. Freedman, \"de Finetti's theorem for Markov chains\", *Annals of Probability*",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Combinatorics/Enumerative/LastExit.lean",
+     "line": 17,
+     "text": "Diaconis--Freedman theorem. Fix a finite prefix of a path and reorder the successor entries used",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Combinatorics/Enumerative/LoopWord.lean",
+     "line": 32,
+     "text": "`TauCeti.loopPathAt_zero` this is exactly the input of Diaconis and Freedman's Markov",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Combinatorics/Enumerative/SuccessorArray.lean",
+     "line": 65,
+     "text": "* P. Diaconis and D. Freedman, \"de Finetti's theorem for Markov chains\", *Annals of Probability*",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Combinatorics/Enumerative/TransitionCount.lean",
+     "line": 31,
+     "text": "This is the combinatorial heart of Markov exchangeability (Diaconis–Freedman), where the",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/ConnectedSum/FakeProjective.lean",
+     "line": 35,
+     "text": "Freedman's classification of simply connected closed `4`-manifolds, and for `ℝℙ⁴` because its",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Smoothable.lean",
+     "line": 17,
+     "text": "closed topological `4`-manifold may or may not carry a smooth structure: Freedman's fake",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/KnotGroup.lean",
+     "line": 32,
+     "text": "the condition is equivalent to the Alexander polynomial being `1` (Crowell; see Freedman–Quinn,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Slice/Basic.lean",
+     "line": 52,
+     "text": "two notions are kept separate on purpose: the gap between them is the content of Freedman's theorem",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Slice/TopologicalGenus.lean",
+     "line": 18,
+     "text": "between the two genera is the subject of Freedman's work on topological four-manifolds.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/DiaconisFreedman.lean",
+     "line": 17,
+     "text": "Diaconis and Freedman represent a recurrent Markov exchangeable process as a mixture of Markov",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/Excursion.lean",
+     "line": 34,
+     "text": "This is the finite-path symmetry that Diaconis and Freedman's representation theorem for Markov",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/FiniteDeFinetti.lean",
+     "line": 62,
+     "text": "* P. Diaconis and D. Freedman, “Finite exchangeable sequences”, *Annals of Probability* 8",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/MarkovExchangeable.lean",
+     "line": 15,
+     "text": "Freedman's *partial exchangeability* — when two finite paths that start at the same state and make",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/MarkovExchangeable/Conditioning.lean",
+     "line": 24,
+     "text": "* P. Diaconis and D. Freedman, \"de Finetti's theorem for Markov chains\", *Annals of Probability*",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/MixedMarkovChain.lean",
+     "line": 17,
+     "text": "Diaconis–Freedman representation theorem: a recurrent Markov exchangeable process is a mixture of",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/PermutedPopulation.lean",
+     "line": 49,
+     "text": "* P. Diaconis and D. Freedman, “Finite exchangeable sequences”, *Annals of Probability* 8",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/Recurrence/AbsorbedWalk.lean",
+     "line": 17,
+     "text": "Diaconis–Freedman representation theorem.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Probability/Exchangeability/Recurrence/Basic.lean",
+     "line": 26,
+     "text": "* P. Diaconis and D. Freedman, \"de Finetti's theorem for Markov chains\", *Annals of Probability*",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 52,
+   "prs": [
+    {
+     "number": 8105,
+     "state": "open",
+     "title": "Mark Erdős Problem 782(i) as solved",
+     "updatedAt": "2026-12-01T21:48:36Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8105",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 7609,
+     "state": "merged",
+     "title": "feat(ErdosProblems/782): add Erdős Problem 782",
+     "updatedAt": "2026-10-26T14:37:08Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/7609",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 6334,
+     "state": "merged",
+     "title": "Add Erdős Problem 781 (monochromatic descending waves), link the formal proof",
+     "updatedAt": "2026-09-20T17:25:58Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/6334",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "overall": "MENTIONED",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "11/8 conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/BauerFurutaMonopole.lean",
+     "line": 108,
+     "text": "* M. Furuta, *Monopole equation and the 11/8-conjecture*, Math. Res. Lett. 8(3) (2001), 279–291,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/FourManifoldIrreducibility.lean",
+     "line": 79,
+     "text": "- M. Furuta, *Monopole equation and the 11/8-conjecture*, Math. Res. Lett. **8** (2001), no. 3,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/FourManifoldBounds.lean",
+     "line": 72,
+     "text": "* M. Furuta, *Monopole equation and the 11/8-conjecture*, Math. Res. Lett. 8 (2001), no. 3,",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 3,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "MENTIONED"
+  }
+ ]
+}

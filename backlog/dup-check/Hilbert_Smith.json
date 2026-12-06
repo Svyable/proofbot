@@ -1,0 +1,106 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Hilbert Smith",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [
+    {
+     "file": "FormalConjectures/HilbertProblems/5.lean",
+     "line": 21,
+     "text": "# Hilbert's Fifth Problem and the Hilbert–Smith Conjecture",
+     "kind": "decl"
+    },
+    {
+     "file": "FormalConjectures/Subsets/FC100SolvedSet2.lean",
+     "line": 142,
+     "text": "decl_name% Hilbert5.hilbert_smith_conjecture.variants.dimension_three,",
+     "kind": "mention"
+    },
+    {
+     "file": "FormalConjectures/Wikipedia/HilbertFifthProblem.lean",
+     "line": 33,
+     "text": "- [Tao's blog](https://terrytao.wordpress.com/2011/08/13/the-hilbert-smith-conjecture/)",
+     "kind": "mention"
+    }
+   ],
+   "fc_content_total": 3,
+   "fp_paths": [],
+   "fp_content": [],
+   "fp_content_total": 0,
+   "prs": [
+    {
+     "number": 7043,
+     "state": "open",
+     "title": "Hilbert–Smith: add second-countable variants with a formal proof",
+     "updatedAt": "2026-12-01T21:49:58Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/7043",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 5463,
+     "state": "merged",
+     "title": "fix(HilbertProblems/5): state the manifold hypothesis in the Hilbert–Smith theorems",
+     "updatedAt": "2026-09-10T14:18:49Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/5463",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 5366,
+     "state": "merged",
+     "title": "fix(HilbertProblems/5): Hilbert–Smith statements were false for uncountable discrete groups",
+     "updatedAt": "2026-09-09T17:49:57Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/5366",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 4599,
+     "state": "closed",
+     "title": "Formalize Pardon's three-dimensional Hilbert–Smith theorem",
+     "updatedAt": "2026-09-07T10:16:01Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/4599",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 3486,
+     "state": "merged",
+     "title": "feat(HilbertProblems): formalize Hilbert-Smith conjecture",
+     "updatedAt": "2026-05-09T19:45:08Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/3486",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [
+    {
+     "number": 6914,
+     "state": "open",
+     "title": "HilbertProblems/5: the Hilbert–Smith conjecture is true",
+     "updatedAt": "2026-10-07T21:01:07Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/6914",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 5365,
+     "state": "closed",
+     "title": "HilbertProblems/5.lean: the Hilbert–Smith statements are false (Lie groups required to be second countable)",
+     "updatedAt": "2026-09-09T17:49:58Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/5365",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 2188,
+     "state": "closed",
+     "title": "Formalize the Hilbert–Smith conjecture",
+     "updatedAt": "2026-03-21T14:03:59Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2188",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "overall": "MENTIONED",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "slice ribbon",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/PretzelLSpace/CorePoly.lean",
+     "line": 34,
+     "text": "- A. G. Lecuona, *On the slice-ribbon conjecture for pretzel knots*, Algebr. Geom. Topol. 15",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 1,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "MENTIONED"
+  }
+ ]
+}

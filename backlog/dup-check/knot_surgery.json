@@ -1,0 +1,46 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "knot surgery",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/LowDimTopology/Cork/RationalLattice.lean",
+     "line": 19,
+     "text": "# Rational and Ruled Surface Intersection Lattices, Cremona Reduction, and Twist-Knot Surgery",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/DehnSurgery/UnknotCosmetic.lean",
+     "line": 12,
+     "text": "# Complete Unknot Surgery Classification and Cosmetic Surgery Sharpness",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/Casson/DedekindRademacherBoyer/DedekindSurgeryJump.lean",
+     "line": 75,
+     "text": "general torus-knot surgery formulas for $\\Sigma(a, b, abn \\pm 1)$, and exact evaluations including",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/Casson/SU2TraceVarietyBrieskorn/BrieskornCassonRokhlin.lean",
+     "line": 1312,
+     "text": "/-! ## Section 4: Trefoil, Figure-Eight, and Unknot Surgery Witnesses -/",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 4,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

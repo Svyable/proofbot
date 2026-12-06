@@ -1,0 +1,58 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "geometric dimension",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/AlgebraicGeometry/EtaleCohomology/PoincareCupAlgebra.lean",
+     "line": 267,
+     "text": "/-- A **fundamental trace form** in geometric dimension `d : ℕ` is a top-degree `R`-linear",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Geometry/Discrete/MassPartition/Defs.lean",
+     "line": 36,
+     "text": "independent condition count `MeasureTheory.equipartitionCondCount`, geometric dimension lower",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/NumberTheory/GaloisRepresentations/PelShimura/GrothendieckFujiwaraTrace.lean",
+     "line": 90,
+     "text": "/-- Finite-rank graded Hecke–Frobenius representation of geometric dimension `d` over a commutative",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/RingTheory/GradedResolution/DoublingRegularity.lean",
+     "line": 147,
+     "text": "/-- Geometric dimension reformulation of the regularity threshold `2 * r + c - n = 2 * r - d`",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/AlgebraicGroup/HopfIdeal/Quotient/Kernel/Dimension.lean",
+     "line": 20,
+     "text": "# Geometric dimensions of scheme-theoretic kernels",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/LinearAlgebra/Matrix/GeneralLinearGroup/UpperUnitriangular/BruhatCell.lean",
+     "line": 21,
+     "text": "parametrization and point count are established; no variety structure or geometric dimension of",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 4,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

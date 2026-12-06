@@ -1,0 +1,129 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Zeeman",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "TauCeti/AlgebraicTopology/SimplicialComplex/Zeeman.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/FewVertexSphere/StellarComm.lean",
+     "line": 13,
+     "text": "# Boundary Cones, Zeeman Subface Commutation, and Internal Disjoint Joins",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/PLTriangulation.lean",
+     "line": 19,
+     "text": "# Piecewise-Linear Triangulations, PL Embeddings, and Alexander--Newman--Zeeman Pillars",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Homology/SpectralConvergence/FiltrationFiveTerm.lean",
+     "line": 23,
+     "text": "Zeeman/Eilenberg-Moore comparison theorem for cohomological spectral sequences in an arbitrary",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/FewVertexSphere/SphereComplement.lean",
+     "line": 56,
+     "text": "* E. C. Zeeman, *Unknotting Combinatorial Balls*,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/FewVertexSphere/StellarGluing.lean",
+     "line": 53,
+     "text": "* E. C. Zeeman, *Unknotting Combinatorial Balls*,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/FewVertexSphere/StellarShelling.lean",
+     "line": 21,
+     "text": "have unified access to `boundaryCone`, Zeeman subface commutation, `disjJoin`, `ballBoundary`,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/CStarAlgebra/QuasiLocalSpinExt.lean",
+     "line": 837,
+     "text": "`β ∈ ℝ`, a single-site Zeeman interaction on `QuasiLocalSpinAlgebra ℕ (Fin 2)` has a `β`-KMS",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/HighDimPoincare.lean",
+     "line": 34,
+     "text": "pillar for the Smale–Stallings–Zeeman–Newman generalized topological Poincaré theorem (`n ≥ 5`),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Zeeman.lean",
+     "line": 130,
+     "text": "def ZeemanConjecture.{u} : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/BingsHouse.lean",
+     "line": 8,
+     "text": "public import TauCeti.AlgebraicTopology.SimplicialComplex.Zeeman",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Collapse/Basic.lean",
+     "line": 17,
+     "text": "These are the collapse notions used in the statement of Zeeman's conjecture.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Collapse/Cylinder/Basic.lean",
+     "line": 17,
+     "text": "supplying a first nontrivial family for which the conclusion of Zeeman's conjecture holds and",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Collapse/Triangulation.lean",
+     "line": 31,
+     "text": "* E. C. Zeeman, *On the dunce hat*, Topology 2 (1964), 341–358.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/DunceHat.lean",
+     "line": 8,
+     "text": "public import TauCeti.AlgebraicTopology.SimplicialComplex.Zeeman",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Product.lean",
+     "line": 36,
+     "text": "cylinder is the simplicial model of the product `K × I` in the statement of Zeeman's conjecture",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/SimplicialComplex/Simplex/Realization.lean",
+     "line": 33,
+     "text": "formulation of Zeeman's conjecture (`Zeeman`).",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 8,
+   "prs": [],
+   "issues": [
+    {
+     "number": 2168,
+     "state": "open",
+     "title": "Zeeman's Conjecture: Collapsibility of Contractible 2-Polyhedron Products",
+     "updatedAt": "2026-02-04T22:45:27Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2168",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

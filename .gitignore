@@ -1,0 +1,10 @@
+# Lake build output and dependency checkouts (rebuildable)
+lean/.lake/
+lean-paperlib/.lake/
+# check_draft / cert_check reports
+reports/
+cert-report.json
+# formal-papers rule: never commit raw manuscript sources
+.source/
+__pycache__/
+*.pyc
