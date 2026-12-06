@@ -47,3 +47,11 @@ Yes. Candidate presupposes (i) an exotic S^4 (open; disputed claim only), (ii) a
 ## 6. Follow-up
 - Nothing to promote; no "solved" or "counterexample" claim should be made. Flag to Chief of Staff only as: candidate #5 falls; correct statement of what a counterexample needs is §1d.
 - UNVERIFIED items to chase if desired: read OpenAI Khovanov PDF section on non-embedding/connected sum; confirm Mazur/Brown years; Poénaru GSC claim status.
+
+## Update after OpenAI release (2026-12-06, America/Chicago) [COND-OAI381]
+PDF and TeX now read (X §1 in full; M intro). This repo does not vendor the PDFs or TeX; see [`sources/openai-381/README.md`](../../sources/openai-381/README.md). This supersedes §0's "I did NOT read the PDF".
+- **Exotic S^4 status:** no longer "open/disputed only". Claimed by two independent routes (Khovanov lasagna in X; nonabelian monopoles in D/E). There is also a Lean proof of ¬SmoothConjectureFor 4 via the monopole route (`lean/OAI/Geometry/SmoothPoincare.lean`). **Build UNVERIFIED** (OpenAI's PR says Lean/Comparator were not run). Status: CLAIMED-PREPRINT plus an unbuilt Lean proof.
+- **Schoenflies is explicitly left open (quoted, X §1):** "Part (3) leaves open the smooth Schoenflies problem. The punctures here cannot occur on either side of a smooth three-sphere in the standard four-sphere." X Thm 1.1(2): X_i # S is exotic for *every* homotopy sphere S, so the X_i are not units of the monoid 𝒮. This confirms my §0 inference (was UNVERIFIED, now VERIFIED-PRIMARY for the X_i).
+- **Our §1d criterion is prior art:** M §1 (quoted): "The smooth four-dimensional Schoenflies conjecture is equivalent to triviality of its group of units", citing Gompf [Section 2]. Relabel §1d from DERIVED to "known (Gompf; restated in OpenAI M)". Novelty: none.
+- **Verdict unchanged:** the candidate is killed. Still open: whether the E sphere or the D family contains a unit (UNVERIFIED; M proves only distinct powers and non-finite-generation).
+- Salvage list §5 item 3 is now answered for the X_i (not units). Items 1, 2 and 4 stand. Add: check whether E (Yamabe sphere) is invertible. If it were, Schoenflies would fail.

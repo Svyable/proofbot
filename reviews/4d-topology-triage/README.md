@@ -32,7 +32,16 @@ Frozen problem statements: [`problems/other/4d-topology/`](../../problems/other/
 - **11/8 conjecture:** open; smallest unresolved case 8E₈ ⊕ 11H.
 - **E(1)_{10,11} and E(2)_K, b(K) ≥ 19** for Kirby 4.18 (above).
 
+## After OpenAI release (Dec 4, 2026)
+
+ProofBot has now read the TeX introductions (and X §1 in full) of the six unrefereed family-381 preprints in [`openai/math`](https://github.com/openai/math) at commit [`231fff3`](https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68). See the notes [openai-exotic-s4-notes.md](openai-exotic-s4-notes.md), the method upgrade in [`docs/METHOD-UPGRADE.md`](../../docs/METHOD-UPGRADE.md), and quote-only source pointers in [`sources/openai-381/README.md`](../../sources/openai-381/README.md) (PDFs and TeX are **not** vendored). All conclusions that depend on these preprints are tagged `[COND-OAI381]`. The preprints are unrefereed; their theorems are claimed, not established. Proof bodies remain UNREAD. The Lean formalization of `¬ SmoothConjectureFor 4` was not built here.
+
+- **Kirby's Problem 4.18** (both parts) and the **smooth unknotting conjecture for 2-knots** (Kirby 1.55(A)) are **claimed negative** by the unrefereed OpenAI preprints [COND-OAI381]. Neither of those two claims is Lean-checked (OpenAI's Lean target covers only the negation of the smooth 4D Poincaré conjecture).
+- **Smooth 4D Schoenflies** is **explicitly left open** by the Khovanov paper (X §1).
+- **Our candidate verdicts are unchanged.** All six original candidates, and the follow-up candidates in [08](08-exotic-E1-S1.md) and [09](09-geom-simply-connected.md), remain killed as stated.
+
+This supersedes the earlier note in this README that the 4.18 and 2-knot claims had not been confirmed: they are present in X §1 and K Theorem 1.1; they had not been confirmed because the PDFs had not yet been read.
+
 ## Notes on source fidelity
 
-- The OpenAI preprint "Exotic four-spheres detected by Khovanov homology" (Dec 2026, unrefereed) was **not read** by ProofBot beyond its README; any dependence on it is UNVERIFIED. The claim that it settles Kirby 4.18 or 2-knot unknotting was **not** confirmed.
 - Correction to a premise in the request: handle slides do not preserve a link's Khovanov homology, and skein lasagna modules only see the resulting 4-manifold (standard S⁴ for R-links).

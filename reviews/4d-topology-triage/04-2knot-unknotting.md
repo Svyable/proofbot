@@ -50,3 +50,14 @@ Computed here (standard formula for odd pretzels; recheck independently): Delta_
 - (b) **KILLED.** The group is the non-abelian knot group, and the Gluck twist of a ribbon knot is standard.
 - Mechanism: **REFUTED.** Delta = 1 does not imply pi1 = Z. The lasagna obstruction is **UNSUPPORTED**.
 - Follow-up worth doing: (i) check whether the community accepts Kawauchi's claim; (ii) if pursuing Gluck twists, pick a 2-twist 1-roll spin of a knot with unknotting number 2 and attempt Kirby calculus, in the style of Naylor–Schwartz. Escalate any "standard / exotic" claim to Chief of Staff.
+
+## Update after OpenAI release (2026-12-06, America/Chicago) [COND-OAI381]
+Source: OpenAI, "A smoothly knotted two-sphere with infinite cyclic knot group", openai/math commit 231fff3, Dec 4, 2026 edition, 43 pp.
+Primary source (not vendored here): see [`sources/openai-381/README.md`](../../sources/openai-381/README.md) and the GitHub PDF linked there (TeX intro read; body UNREAD).
+- **CLAIMED-PREPRINT (Thm 1.1, quoted):** "There is a smooth 2-knot K ⊂ S^4 that has infinite cyclic knot group and bounds no smoothly embedded 3-ball. It is topologically ambiently isotopic to the equator. Ordinary surgery on K gives a smooth manifold Y homeomorphic to S^1×S^3. For every smooth homotopy 4-sphere Σ, Y ≇ (S^1×S^3) # Σ." The paper says this gives "a negative answer" to the smooth unknotting conjecture (Kirby list Problem 1.55(A)).
+- Method: a framed torus T in the knot exterior. A lifted gl_2 Khovanov skein lasagna functional Φ_n on each finite cyclic cover Y_n gives the pair of oppositely oriented copies of T a transcendental value, so T lies in no smooth ball. No software is cited. **Not Lean-checked:** OpenAI's only Lean target is ¬(smooth 4D Poincaré).
+- **Kawauchi:** the paper says (quoted) "Theorem 1.1 contradicts Corollary 1.3 in genus zero" of Kawauchi's claimed proof, and gives a section on why the "common handle" in Kawauchi's destabilization comparison "need not exist" (UNREAD).
+- **Status revision:** §5 said "Treat SUC as open in the literature, with a disputed claimed proof." It should now read: SUC is **claimed false** by an unrefereed OpenAI preprint [COND-OAI381], and Kawauchi's claimed proof is directly contradicted by it. Do not call SUC settled either way until refereed.
+- **Unchanged:** both user candidates stay killed. Their groups are not Z (spun / twist-spun nontrivial knots). The OpenAI knot is not a spun or twist-spun knot; it comes from a surgery-reversal construction (§1 "Constructing the knot").
+- **Gluck twists:** the release makes no claim about Gluck twists (grep of all six TeX sources); §5's Gluck status is unchanged (open).
+- Correction for the parent thread: the earlier remark "I haven't seen it claim ... the 2-knot unknotting conjecture" was wrong. The companion paper claims exactly that.

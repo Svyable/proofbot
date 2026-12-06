@@ -48,3 +48,8 @@ Does every simply connected closed smooth 4-manifold admit a handle decompositio
 ## 6. Gap register
 - G1: Tange paper is a preprint (v4 Jan 2025); refereed status UNVERIFIED. Lee–Yun is an unrefereed Jan 2026 preprint.
 - G2: whether any post-Jan-2025 work resolves Q1.5 — one search found none; not exhaustive.
+
+## Update after OpenAI release (2026-12-06, America/Chicago) [COND-OAI381]
+- OpenAI X §1 claims a negative answer to both parts of Kirby 4.18 via knot-bar homotopy spheres that need both 1- and 3-handles (see `06-kirby-418.md`, Update). If correct, the general question in §1 is answered **negatively**.
+- **Unaffected:** our suspects (E(1)_{T(10,11)}; K3_K with bridge number ≥ 19) are exotic *non-sphere* manifolds. The release says nothing about E(n) or K3 handle structures (grep). "Does every exotic E(n)_K admit a 1-handle-free decomposition?" stays open, and so do Tange's questions.
+- Tool note: the new obstruction (F `eval:seed`) is formulated for homotopy *spheres*. Whether it extends to b_2 > 0 is UNVERIFIED. F's abstract mentions an |H_1|-dimensional evaluation for surgeries on loops in #^r S^1×S^3, which is not a K3 statement.
