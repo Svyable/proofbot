@@ -1,0 +1,56 @@
+== 18nh_00000601_0 CleHAI crossings 77 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.69302109128 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(20, 8, 21, 7), (8, 20, 9, 19), (5, 25, 6, 24), (13, 23, 14, 22), (21, 15, 22, 14), (15, 19, 16, 18), (25, 5, 0, 4), (10, 3, 11, 4), (2, 9, 3, 10), (1, 16, 2, 17), (23, 13, 24, 12), (6, 11, 7, 12), (17, 0, 18, 1)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_0 cgiGCecgikbdkbdkIGC crossings 75 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.6930210913 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(15, 22, 16, 23), (7, 11, 8, 10), (9, 24, 10, 25), (20, 4, 21, 3), (11, 7, 12, 6), (4, 14, 5, 13), (12, 17, 13, 18), (2, 22, 3, 21), (19, 14, 20, 15), (25, 8, 0, 9), (5, 19, 6, 18), (16, 2, 17, 1), (23, 1, 24, 0)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_0 gDndGlecliCEL crossings 90 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.6930210913 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(19, 8, 20, 9), (9, 18, 10, 19), (7, 11, 8, 10), (25, 13, 0, 12), (22, 16, 23, 15), (2, 18, 3, 17), (13, 25, 14, 24), (14, 6, 15, 5), (6, 1, 7, 2), (16, 22, 17, 21), (3, 20, 4, 21), (23, 4, 24, 5), (11, 1, 12, 0)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_1 Gde crossings 77 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.69302109128 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(21, 10, 22, 11), (24, 3, 25, 4), (19, 23, 20, 22), (1, 8, 2, 9), (17, 5, 18, 4), (6, 16, 7, 15), (23, 19, 24, 18), (16, 0, 17, 25), (14, 8, 15, 7), (9, 13, 10, 12), (2, 14, 3, 13), (11, 20, 12, 21), (5, 0, 6, 1)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_1 kJKaBCHbLCHEkJKa crossings 73 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.69302109128 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(1, 18, 2, 19), (12, 5, 13, 6), (7, 14, 8, 15), (15, 8, 16, 9), (20, 10, 21, 9), (19, 17, 20, 16), (13, 23, 14, 22), (6, 22, 7, 21), (17, 2, 18, 3), (23, 5, 24, 4), (24, 12, 25, 11), (10, 0, 11, 25), (3, 1, 4, 0)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_1 jFEDfJEDJAEDfJia crossings 80 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.69302109128 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(25, 6, 0, 7), (4, 16, 5, 15), (16, 4, 17, 3), (14, 24, 15, 23), (19, 10, 20, 11), (2, 18, 3, 17), (8, 1, 9, 2), (9, 20, 10, 21), (21, 19, 22, 18), (24, 14, 25, 13), (5, 22, 6, 23), (12, 8, 13, 7), (11, 1, 12, 0)]
+  comp 1 simplified crossings 18 is K_G: True
+== 18nh_00000601_2 eeDaflAdEAdEEieeDaiflA crossings 115 lk [[0, 0], [0, 0]]
+  pi1 (0,0)-surgery: 2 gens, relators []
+  comp 0 simplified crossings 13 is K_G: False
+    after more simplify: 13 crossings
+    HFK: genus 2 fibered True tau 0 total rank 17 L-space False
+    vol 5.6930210913 solution all tetrahedra positively oriented identify [v2272(0,0), K7_85(0,0), K13n469(0,0)]
+    PD [(2, 13, 3, 14), (14, 21, 15, 22), (22, 17, 23, 18), (11, 21, 12, 20), (12, 3, 13, 4), (18, 1, 19, 2), (19, 5, 20, 4), (23, 9, 24, 8), (15, 11, 16, 10), (7, 25, 8, 24), (9, 17, 10, 16), (25, 7, 0, 6), (5, 1, 6, 0)]
+  comp 1 simplified crossings 18 is K_G: True

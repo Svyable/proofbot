@@ -1,0 +1,4 @@
+iso to census K13n469: True
+HFK {'L_space_knot': False, 'epsilon': 0, 'fibered': True, 'modulus': 2, 'nu': 0, 'seifert_genus': 2, 'tau': 0, 'total_rank': 17}
+1-band search: unknot reached: True ['2802_0_2', 'ribbon_2_15_4f1350dc'] 0.1s
+verify True

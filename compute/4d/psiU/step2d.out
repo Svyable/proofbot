@@ -1,0 +1,29 @@
+18nh_00000601_0 spec ERR The Dirichlet construction failed.
+18nh_00000601_0 trial 1 len 2.219433876919845 - 1.23182585684964 E-14*I mult 2 word CleHAI -> S^3\K_G? True
+18nh_00000601_0 spec ERR The Dirichlet construction failed.
+18nh_00000601_0 trial 3 len 2.219433875920683 - 8.15338349504594 E-11*I mult 2 word cjAGJCabcHjA -> S^3\K_G? ERR RecursionError('maximum recursion depth exceeded')
+18nh_00000601_0 spec ERR The Dirichlet construction failed.
+18nh_00000601_0 trial 5 len 2.219433876919623 - 1.08482797126573 E-13*I mult 2 word IKejci -> S^3\K_G? ERR RecursionError('maximum recursion depth exceeded')
+18nh_00000601_0 trial 6 len 2.219433876278098 - 9.53166728588346 E-11*I mult 2 word cgiGCecgikbdkbdkIGC -> S^3\K_G? True
+18nh_00000601_0 trial 7 len 2.219433876919822 - 1.66707099293653 E-14*I mult 2 word kkak -> S^3\K_G? ERR RecursionError('maximum recursion depth exceeded')
+18nh_00000601_0 trial 8 len 2.219433876616548 - 1.15775986377322 E-10*I mult 2 word cKjnAcKjjgNJki -> S^3\K_G? False
+18nh_00000601_0 trial 9 len 2.219433875399021 - 2.12168700323772 E-10*I mult 2 word gDndGlecliCEL -> S^3\K_G? True
+18nh_00000601_0 trial 10 len 2.219433876919787 - 4.63166522175481 E-14*I mult 2 word DEfdig -> S^3\K_G? False
+18nh_00000601_0 trial 11 len 2.219433876916781 - 1.73112593749599 E-12*I mult 2 word bAOcDMK -> S^3\K_G? ERR RecursionError('maximum recursion depth exceeded')
+18nh_00000601_1 trial 0 len 2.219433876908018 - 1.17973604745833 E-11*I mult 2 word Gde -> S^3\K_G? True
+18nh_00000601_1 trial 1 len 2.219433876853056 - 3.72251204217520 E-11*I mult 2 word kJKaBCHbLCHEkJKa -> S^3\K_G? True
+18nh_00000601_1 trial 2 len 2.219433876919819 - 4.90266691026164 E-14*I mult 2 word aJdaJ -> S^3\K_G? False
+18nh_00000601_1 trial 3 len 2.219433876899213 - 4.96097333421610 E-12*I mult 2 word jFEDfJEDJAEDfJia -> S^3\K_G? True
+18nh_00000601_1 trial 4 len 2.219433877444936 - 3.48081179403383 E-10*I mult 2 word dfBDBECJdgeb -> S^3\K_G? True
+18nh_00000601_2 trial 0 len 2.219433876896263 - 2.12979405783475 E-11*I mult 2 word eeDaflAdEAdEEieeDaiflA -> S^3\K_G? True
+18nh_00000601_2 trial 1 len 2.219433876924693 - 3.32310072009944 E-11*I mult 2 word LiKLiKgBgBLiKLiKgB -> S^3\K_G? False
+18nh_00000601_2 spec ERR The Dirichlet construction failed.
+18nh_00000601_2 spec ERR The Dirichlet construction failed.
+18nh_00000601_2 trial 4 len 2.219433875375455 - 4.57038435341788 E-10*I mult 2 word efGGKgFEAfAIefGigFEAfAIefG -> S^3\K_G? False
+18nh_00000601_2 trial 5 len 2.219433876687532 - 9.96031804518482 E-11*I mult 2 word felMeJB -> S^3\K_G? False
+18nh_00000601_2 trial 6 len 2.219433876920096 - 4.76921910910211 E-14*I mult 2 word cgBHGbGCbGC -> S^3\K_G? False
+18nh_00000601_2 trial 7 len 2.219433876920436 - 1.98931663708765 E-12*I mult 2 word hgDfBFdHgAH -> S^3\K_G? False
+18nh_00000601_2 spec ERR The Dirichlet construction failed.
+18nh_00000601_2 spec ERR The Dirichlet construction failed.
+18nh_00000601_2 trial 10 len 2.219433876919437 - 5.29520874997899 E-13*I mult 2 word FCJk -> S^3\K_G? False
+18nh_00000601_2 trial 11 len 2.219433876336436 - 1.55970258816770 E-10*I mult 2 word IgcgcgcadeHgcjadeCGhEDA -> S^3\K_G? ERR RecursionError('maximum recursion depth exceeded')

@@ -1,0 +1,26 @@
+[    0.2s] DIR K link 4 Y solution contains degenerate tetrahedra vol 7.33
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+[    0.2s] spectrum ERR The Dirichlet construction failed.
+Traceback (most recent call last):
+  File "<workdir>/compute/slides/slide_search.py", line 42, in <module>
+    log('geodesics up to',maxlen,':',len(spec))
+                                     ~~~^^^^^^
+TypeError: object of type 'NoneType' has no len()

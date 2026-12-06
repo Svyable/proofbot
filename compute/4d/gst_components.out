@@ -1,0 +1,4 @@
+Q = T(2,3)#T(2,-3) | crossings 6 | fibered True genus 2 tau 0 | Alexander (t**2 - t + 1)**2
+V_2 = T(2,3)#-T(2,3) | crossings 6 | fibered True genus 2 tau 0 | Alexander (t**2 - t + 1)**2
+V_3 = T(3,4)#-T(3,4) | crossings 16 | fibered True genus 6 tau 0 | Alexander t**2*(t**2 - t + 1)**2*(t**4 - t**2 + 1)**2
+V_4 = T(4,5)#-T(4,5) | crossings 30 | fibered True genus 12 tau 0 | Alexander t**6*(t**4 - t**3 + t**2 - t + 1)**2*(t**8 - t**6 + t**4 - t**2 + 1)**2

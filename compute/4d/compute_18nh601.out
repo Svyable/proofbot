@@ -1,0 +1,14 @@
+link <Link: 1 comp; 18 cross> components 1
+volume 11.934508150 solution_type all tetrahedra positively oriented
+verify err Sorry, this feature requires using SnapPy inside Sage.
+symmetry group Z/2 amphicheiral? True
+isosig oLvLPAwLQQccfehhfijmknlmnnltelgwvugogokgj_bBBa
+Traceback (most recent call last):
+  File "<workdir>/compute_18nh601.py", line 11, in <module>
+    print('alexander',K.alexander_polynomial())
+                      ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<workdir>/.venv-snappy/lib/python3.13/site-packages/decorator/__init__.py", line 340, in sync_fun
+    return caller(func, *(extras + args), **kw)
+  File "<workdir>/.venv-snappy/lib/python3.13/site-packages/spherogram/sage_helper.py", line 37, in _sage_method
+    raise SageNotAvailable('Sorry, this feature requires using SnapPy inside Sage.')
+spherogram.sage_helper.SageNotAvailable: Sorry, this feature requires using SnapPy inside Sage.
