@@ -1,0 +1,174 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "left orderable",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/Algebra/Order/LeftOrderable.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Algebra/Order/CircularExtension/Basic.lean",
+     "line": 1222,
+     "text": "theorem Group.IsLeftOrderable.isCircularlyOrderable {G : Type*} [Group G]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/CircularExtension/BiCircular.lean",
+     "line": 1278,
+     "text": "theorem not_isLeftOrderable_circle : ¬ Group.IsLeftOrderable Circle := by",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/DynamicalOrderIso.lean",
+     "line": 175,
+     "text": "theorem isLeftOrderable_orderIso (α : Type*) [LinearOrder α] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/LeftOrderSpace.lean",
+     "line": 115,
+     "text": "theorem isLeftOrderable_tfae (G : Type u) [Group G] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/LeftOrderable.lean",
+     "line": 9,
+     "text": "# Left-Orderable and Bi-Orderable Groups, Positive Cones, Conradian Orders, and Local Indicability",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/LeviOrderability.lean",
+     "line": 174,
+     "text": "private lemma isLeftOrderable_multiplicative_iff :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Braid/InfiniteBraid.lean",
+     "line": 535,
+     "text": "theorem isLeftOrderable_pureSubgroup : Group.IsLeftOrderable pureSubgroup :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Braid/Linearity.lean",
+     "line": 286,
+     "text": "theorem isLeftOrderable_of_le_two {n : ℕ} (hn : n ≤ 2) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Braid/PureBraidOrderability.lean",
+     "line": 831,
+     "text": "theorem isLeftOrderable_pureSubgroup (n : ℕ) : Group.IsLeftOrderable (pureSubgroup n) :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Braid/SurfaceBraid/TwoStrandTorsion.lean",
+     "line": 282,
+     "text": "private lemma not_isLeftOrderable_of_finite_nontrivial {G : Type*} [Group G] [Finite G]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/LimitGroup/BiOrderability.lean",
+     "line": 93,
+     "text": "theorem IsLeftOrderable.pi {ι : Type*} {G : ι → Type*} [∀ i, Group (G i)]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/MarkedGroup/Orderable.lean",
+     "line": 188,
+     "text": "theorem isLeftOrderable_iff_nonempty_leftPositiveCone {G : Type*} [Group G] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/MarkedGroup/Quasivariety.lean",
+     "line": 327,
+     "text": "def leftOrderableMarkings (n : ℕ) : Set (MarkedGroup n) := {M | Group.IsLeftOrderable M.Carrier}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Torsion/Orderable/Basic.lean",
+     "line": 74,
+     "text": "theorem isLeftOrderable_iff_forall_fin_subsemigroup {G : Type*} [Group G] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Torsion/Orderable/HNN.lean",
+     "line": 385,
+     "text": "theorem isLeftOrderable_of_forall_fg {G : Type*} [Group G] {A B : Subgroup G} {φ : A ≃* B}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Torsion/Orderable/NilpotentHNN.lean",
+     "line": 1166,
+     "text": "theorem isLeftOrderable_of_fg_isNilpotent_isMulTorsionFree {G : Type*} [Group G]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Torsion/Orderable/Unipotent.lean",
+     "line": 394,
+     "text": "theorem isLeftOrderable_antidiag (n : ℕ) (R : Type*) [Ring R] [LinearOrder R]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Braid/LawrenceKrammerBirman/PureBraidOrder.lean",
+     "line": 854,
+     "text": "theorem pureBraid_isLeftOrderable (n : ℕ) : Group.IsLeftOrderable (pureSubgroup n) :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Braid/ReducedBurauDehornoyOrd/DehornoyPositiveCone.lean",
+     "line": 1257,
+     "text": "theorem isLeftOrderable_braidGroup_three : Group.IsLeftOrderable (TauCeti.BraidGroup 3) :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/MappingClassGroup/Bordered/StandardAction.lean",
+     "line": 1408,
+     "text": "@[megatheorem_corollary] theorem isLeftOrderable_borderedMappingClassGroup :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/ModelTheory/Compactness/RadoSelectionKonigBeth/RadoMalcevLefschetz.lean",
+     "line": 1088,
+     "text": "lemma: a group `G` is left-orderable if and only if every finitely generated subgroup `H ≤ G`",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/RingTheory/Unit/PolynomialGroupRingUnits/PolynomialHigmanUnits.lean",
+     "line": 775,
+     "text": "theorem leftOrderable_groupRing_trivialUnits (D : Type u) (G : Type v)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/SurfaceMappingClass/IvanovTorelli.lean",
+     "line": 95,
+     "text": "private theorem noZeroDivisors_monoidAlgebra_of_isLeftOrderable {G : Type*} [Group G]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/Order/CircularExtension/AlgTranslation.lean",
+     "line": 701,
+     "text": "point, `G` is left-orderable, and `z : G` is cofinal in every left ordering of `G`, then `ρ z` has",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Equations/Nonsingular.lean",
+     "line": 3,
+     "text": "public import PaperLib.Algebra.Order.LeftOrderable",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 28,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "surface subgroup",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/GroupTheory/Geometric/CannonConjecture.lean",
+     "line": 98,
+     "text": "@[expose] def Subgroup.IsClosedHyperbolicSurfaceSubgroup {G : Type u} [Group G] (H : Subgroup G) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/Hyperbolic/WeilPetersson/Defs.lean",
+     "line": 35,
+     "text": "/-- Underlying Fuchsian surface subgroup. -/ group : Subgroup PSL(2, ℝ)",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 2,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

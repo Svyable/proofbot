@@ -1,0 +1,21 @@
+# ProofBot draft-checking project.
+#
+# Builds ProofBot drafts against google-deepmind/formal-conjectures exactly as upstream
+# does: same Lean toolchain, same Mathlib rev (inherited through formal-conjectures'
+# own manifest), same in-Lean linters. See lean/README.md for how to bump the pin.
+name = "proofbot_drafts"
+defaultTargets = ["ProofbotDrafts"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# Pinned to an exact upstream commit on main. Bump with scripts/bump_fc_pin.sh.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "e1528c85e79cbeb98f16943eeef9079c068c79e7"
+
+[[lean_lib]]
+name = "ProofbotDrafts"

@@ -1,0 +1,58 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Borel conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/Topology/Manifold/TopologicalStructureSet.lean",
+     "line": 13,
+     "text": "# Topological Manifold Structure Sets and the Borel Conjecture Predicate",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/CStarAlgebra/KasparovAssembly/ClassifyingSpace.lean",
+     "line": 83,
+     "text": "* A. Bartels and W. Lück, *The Borel conjecture for hyperbolic and CAT(0)-groups*, Annals of",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/BorelRigidity.lean",
+     "line": 66,
+     "text": "* A. Bartels and W. Lück, *The Borel conjecture for hyperbolic and CAT(0)-groups*, Annals of",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 3,
+   "prs": [
+    {
+     "number": 8043,
+     "state": "open",
+     "title": "Borel Conjecture",
+     "updatedAt": "2026-11-17T19:22:51Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/8043",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [
+    {
+     "number": 2186,
+     "state": "open",
+     "title": "Borel conjecture: Homotopy equivalence implies homeomorphism for closed manifolds",
+     "updatedAt": "2026-02-06T19:12:52Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2186",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

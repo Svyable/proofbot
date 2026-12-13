@@ -1,0 +1,46 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "unknot detection",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/SliceConcordance.lean",
+     "line": 20,
+     "text": "# Ozsváth–Szabó `τ` Slice-Genus Bound, Milnor Slice-Genus Theorem, and Genus-Zero Unknot Detection",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/ThinGridHomology.lean",
+     "line": 12,
+     "text": "# Homological Thinness and Torsion-Order Unknot Detection",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/AlternatingThinness.lean",
+     "line": 20,
+     "text": "`K[X]`-module decomposition, smooth unknot detection, and Zhuang's alternation-number lower bound:",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/BauerFurutaMonopole.lean",
+     "line": 1142,
+     "text": "/-- **Unknot detection by nontrivial Dehn surgery**: a smooth knot $K \\subset S^3$ is smoothly",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 4,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

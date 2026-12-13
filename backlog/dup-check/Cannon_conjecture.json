@@ -1,0 +1,30 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Cannon conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/GroupTheory/Geometric/CannonConjecture.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/GroupTheory/Geometric/CannonConjecture.lean",
+     "line": 153,
+     "text": "@[expose] def Group.CannonConjecture {G : Type u} [Group G] {S : Set G}",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 1,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

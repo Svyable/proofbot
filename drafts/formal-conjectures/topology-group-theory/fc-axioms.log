@@ -1,0 +1,11 @@
+'Kourovka.«17.86».kourovka_17_86_a.test_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka.«18.6».isAmenable_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/proofbot-4d/scratch/Axioms.lean:5:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Kourovka.«18.6».isResiduallyAmenable_of_residuallyFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhiteheadAsphericity.isAspherical_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WhiteheadAsphericity.whitehead_asphericity_conjecture' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

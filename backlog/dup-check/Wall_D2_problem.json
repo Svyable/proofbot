@@ -1,0 +1,21 @@
+{
+ "overall": "CLEAR",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Wall D2 problem",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [],
+   "fp_content_total": 0,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "CLEAR"
+  }
+ ]
+}

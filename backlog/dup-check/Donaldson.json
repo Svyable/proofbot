@@ -1,0 +1,333 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Donaldson",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/AsymptoticPartition.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/InterlacingMaya.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/MacMahon.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/PlanePartition.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/Plethystic.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/PolynomialReduction.lean",
+    "PaperLib/AlgebraicGeometry/DonaldsonThomas/WallCrossing.lean",
+    "PaperLib/Geometry/Complex/ChenDonaldsonSun.lean",
+    "PaperLib/Geometry/ComplexGeometricAnalysis/DonaldsonUhlenbeckYau/SharpnessWitness.lean",
+    "PaperLib/Geometry/ComplexGeometricAnalysis/DonaldsonUhlenbeckYau/TrivialWitness.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Algebra/ClusterAlgebra/Reddening.lean",
+     "line": 11,
+     "text": "# Green and Red Cluster Vertices, Reddening Sequences, and Donaldson–Thomas Permutations",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/MusielakSobolev/BoundedEmbeddingWitnesses.lean",
+     "line": 958,
+     "text": "theorem not_fracDonaldsonTrudinger_of_supercritical :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/MusielakSobolev/ConjugateScaling.lean",
+     "line": 115,
+     "text": "theorem HasScalingBounds.fracDonaldsonTrudinger {d : ℕ} (hd : 0 < d) {s : ℝ} (hs : 0 < s)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/MusielakSobolev/FractionalConjugate.lean",
+     "line": 111,
+     "text": "def FracDonaldsonTrudinger (d : ℕ) (s : ℝ) (Φ : ℝ → ℝ) : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Analysis/OrliczSobolev/WeakGradient.lean",
+     "line": 15,
+     "text": "# Donaldson–Trudinger Inequality, Space Definition, and Mollification on `D1Phi`",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/Complex/ChenDonaldsonSun.lean",
+     "line": 21,
+     "text": "# Chen–Donaldson–Sun Theorem and Matsushima Reductivity",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/Complex/KStability.lean",
+     "line": 10,
+     "text": "# Donaldson–Futaki Invariant, Graded Weight Asymptotics, and K-Stability",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/ComplexGeometricAnalysis/BandoMabuchi.lean",
+     "line": 195,
+     "text": "theorem donaldsonFutaki_eq_zero_of_isKSemistableFano_of_invertible",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/ComplexGeometricAnalysis/ChowMumford.lean",
+     "line": 238,
+     "text": "theorem donaldsonFutakiInvariant_eq_paulTianCmDegree {L_fib_top : ℝ} (hL : L_fib_top ≠ 0) (n : ℕ)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/ComplexGeometricAnalysis/DonaldsonUhlenbeckYau/TrivialWitness.lean",
+     "line": 15,
+     "text": "# Trivial-Bundle Witnesses for Donaldson–Uhlenbeck–Yau (under standard Lean axioms)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Geometry/Contact/AsymptoticSection.lean",
+     "line": 677,
+     "text": "private theorem donaldson_cond2",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/FourManifoldClassification.lean",
+     "line": 20,
+     "text": "# Classification of Closed Simply Connected 4-Manifolds (Freedman and Donaldson)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/MeasureTheory/Function/SobolevConjugate.lean",
+     "line": 11,
+     "text": "# Donaldson–Trudinger Sobolev Conjugate $N$-Functions",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/FourManifoldBounds.lean",
+     "line": 245,
+     "text": "def IsDonaldsonWallClass (B : BilinForm ℤ A) (c : A) (d : ℤ) (ξ : A) : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DerivedFourierMukai/BridgelandManifold.lean",
+     "line": 61,
+     "text": "* Kontsevich--Soibelman (2008), *Stability structures, motivic Donaldson--Thomas invariants and",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DonaldsonThomas/AsymptoticPartition.lean",
+     "line": 3,
+     "text": "public import PaperLib.AlgebraicGeometry.DonaldsonThomas.InterlacingMaya",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DonaldsonThomas/InterlacingMaya.lean",
+     "line": 3,
+     "text": "public import PaperLib.AlgebraicGeometry.DonaldsonThomas.PlanePartition",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DonaldsonThomas/PlanePartition.lean",
+     "line": 3,
+     "text": "public import PaperLib.AlgebraicGeometry.DonaldsonThomas.Plethystic",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DonaldsonThomas/PolynomialReduction.lean",
+     "line": 15,
+     "text": "Donaldson--Thomas invariants `ω ↦ I(v)(ω)` as universal multivariable polynomials evaluated at",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/DonaldsonThomas/WallCrossing.lean",
+     "line": 13,
+     "text": "Three-dimensional Calabi-Yau categories in local Donaldson-Thomas theory arise from Jacobian",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/Enumerative/QuantumKTheory/AdamsCycleTrace.lean",
+     "line": 8,
+     "text": "public import PaperLib.AlgebraicGeometry.DonaldsonThomas.Plethystic",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/MusielakSobolev/BoundedEmbedding.lean",
+     "line": 63,
+     "text": "have hdt := hsc.diagTrace_univ.fracDonaldsonTrudingerOn (Nat.succ_pos n) hs0 hG.diagTrace hℓ0",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/OrliczSobolev/DomainEmbedding.lean",
+     "line": 14,
+     "text": "homogeneous Orlicz–Sobolev space `D1Phi E Φ μ`, the critical Donaldson–Trudinger Sobolev embedding",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/OrliczSobolev/HomogeneousSpace.lean",
+     "line": 1173,
+     "text": "⟨donaldsonTrudingerConst E μ * M, fun n ↦",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/PDE/MongeAmpere/AbreuExistence.lean",
+     "line": 54,
+     "text": "* S. K. Donaldson, *Extremal metrics on toric surfaces: a continuity method*,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/Homology/Embedding/Regrade.lean",
+     "line": 52,
+     "text": "* S. Piunikhin, D. Salamon, M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Algebra/Homology/SquareZero/CohomologyRing.lean",
+     "line": 61,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/InnerProductSpace/HodgeStar/ComplexStructure.lean",
+     "line": 58,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford (1990).",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/InnerProductSpace/HodgeStar/Kahler/Basic.lean",
+     "line": 97,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford (1990).",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/InnerProductSpace/HodgeStar/Kahler/Hermitian.lean",
+     "line": 81,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford (1990),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/PDE/SeibergWitten/ASDDeformation.lean",
+     "line": 63,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University Press,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/PDE/SeibergWitten/AbelianDeformation.lean",
+     "line": 76,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/PDE/SeibergWitten/DeformationSymbol.lean",
+     "line": 96,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford (1990).",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/PDE/Vortex/FramedGauge/Limit.lean",
+     "line": 63,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University Press,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/PDE/Vortex/FramedGauge/Topology.lean",
+     "line": 92,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University Press,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Riemannian/AlmostComplex.lean",
+     "line": 58,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University Press,",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Riemannian/SelfDual/Basic.lean",
+     "line": 144,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Riemannian/SelfDual/Eigenbundle.lean",
+     "line": 101,
+     "text": "* S. K. Donaldson and P. B. Kronheimer, *The Geometry of Four-Manifolds*, Oxford University",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Basic.lean",
+     "line": 74,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Bubbling.lean",
+     "line": 65,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Comparison.lean",
+     "line": 77,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Map.lean",
+     "line": 54,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/PairOfPants.lean",
+     "line": 60,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Product.lean",
+     "line": 131,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Sewing.lean",
+     "line": 32,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cap/Unit.lean",
+     "line": 61,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/ComparisonFamily.lean",
+     "line": 79,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/ComparisonFamily/AlmostComplex.lean",
+     "line": 77,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Cutoff.lean",
+     "line": 63,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Symplectic/Floer/Grading.lean",
+     "line": 72,
+     "text": "* S. Piunikhin, D. Salamon and M. Schwarz, *Symplectic Floer–Donaldson theory and quantum",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 63,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

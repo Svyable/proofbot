@@ -1,0 +1,184 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "unknotting number",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "TauCeti/KnotTheory/Grid/CrossingChange/UnknottingNumber.lean",
+    "TauCeti/KnotTheory/Grid/TorusLink/UnknottingNumber.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/Braid/DeltaMove.lean",
+     "line": 345,
+     "text": "noncomputable def deltaUnknottingNumber (K : MarkovQuotient) : ℕ∞ := deltaMoveGraph.edist K unknot",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/AlternatingThinness.lean",
+     "line": 664,
+     "text": "theorem GridLink.alternationNumber_le_unknottingNumber (L : GridLink) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/GridConcordance.lean",
+     "line": 178,
+     "text": "theorem unknottingNumber_le_gordianEdist_add (L L' : GridLink) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/GridCrossingChange.lean",
+     "line": 867,
+     "text": "theorem natAbs_tau_le_unknottingNumber_grid_crossing_change {L : GridLink} (hL : L.IsKnot)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/GridHomologyStructure.lean",
+     "line": 123,
+     "text": "theorem unknottingNumber_reverse (L : GridLink) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Grid/GridNumber.lean",
+     "line": 883,
+     "text": "theorem one_le_unknottingNumber_toGridLink_torusLink_one_two_mul {k : ℕ} (hk : 1 ≤ k) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/GordianCrossingDistance.lean",
+     "line": 26,
+     "text": "# Gordian Crossing Distance and Unknotting Number for Seifert Matrices and Closed Braids",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/MurasugiNakanishiBounds.lean",
+     "line": 73,
+     "text": "theorem braidUnknottingNumber_twoStrand_odd (k : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/MurasugiSignatureBound.lean",
+     "line": 241,
+     "text": "theorem half_natAbs_signature_add_nullity_le_seifertUnknottingNumber",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/NakanishiAlexanderBound.lean",
+     "line": 78,
+     "text": "theorem le_seifertUnknottingNumber_of_enat_step (g : ∀ {m : ℕ}, Matrix (Fin m) (Fin m) ℤ → ℕ∞)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/WendtBranchedCover.lean",
+     "line": 103,
+     "text": "theorem branchedDoubleCoverMinGenCount_le_seifertUnknottingNumber (X : IntegralSquareMatrix) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/NakanishiWendtLickorish/DoubleCoverBounds.lean",
+     "line": 309,
+     "text": "noncomputable def braidUnknottingNumber (K : BraidKnotQuotient) : ℕ∞ :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/NakanishiWendtLickorish/DoubleCoverIsometry.lean",
+     "line": 368,
+     "text": "theorem braidUnknottingNumber_ne_top_of_isBraidKnot {K : BraidKnotQuotient} (hK : IsBraidKnot K) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/NakanishiWendtLickorish/NakanishiUnknottingBounds.lean",
+     "line": 17,
+     "text": "# Nakanishi, Wendt, and Lickorish Unknotting-Number Bounds",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Tangle/RationalTangle/CrossingMove.lean",
+     "line": 63,
+     "text": "- T. Kanenobu and H. Murakami, *Two-bridge knots with unknotting number one*,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/MurasugiNakanishiBound/AlexanderModuleCokernel.lean",
+     "line": 52,
+     "text": "- Y. Nakanishi, *A note on unknotting number*, Math. Sem. Notes Kobe Univ. **9** (1981), 99–108.",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/NakanishiWendtLickorish/WendtLickorishBounds.lean",
+     "line": 26,
+     "text": "Lickorish unknotting-number bounds under standard Lean axioms (`propext`, `Classical.choice`,",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Unknotting/TristramLevineGordianMet/GordianTristramLinking.lean",
+     "line": 20,
+     "text": "import TauCeti.KnotTheory.Grid.TorusLink.UnknottingNumber",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/CrossingChange/Tau.lean",
+     "line": 245,
+     "text": "theorem natAbs_tau_le_unknottingNumber {L : GridLink} (hL : L.IsKnot)",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/CrossingChange/Transpose.lean",
+     "line": 11,
+     "text": "# Transposition preserves unknotting number",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/CrossingChange/UnknottingNumber.lean",
+     "line": 13,
+     "text": "# Crossing changes and the unknotting number of grid links",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/Milnor.lean",
+     "line": 81,
+     "text": "theorem le_unknottingNumber_toGridLink_torusLink (p q : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/UnknottingNumber.lean",
+     "line": 13,
+     "text": "# Unknotting numbers of torus link grids",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Algebra/Module/GradedModule/NonTorsionDegree.lean",
+     "line": 59,
+     "text": "multiplication by `U`, from which the unknotting-number bound on `τ` follows.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/FullTwist.lean",
+     "line": 8,
+     "text": "public import TauCeti.KnotTheory.Grid.CrossingChange.UnknottingNumber",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 18,
+   "prs": [],
+   "issues": [
+    {
+     "number": 2166,
+     "state": "open",
+     "title": "Unknotting Problem",
+     "updatedAt": "2026-02-05T18:48:05Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2166",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

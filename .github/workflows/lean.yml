@@ -1,0 +1,154 @@
+name: lean-pipeline
+
+# Builds ProofBot drafts against the pinned google-deepmind/formal-conjectures toolchain,
+# prints axioms for every declaration, runs style lint and re-checks computation certificates.
+# Read-only with respect to upstream: nothing here talks to the DeepMind repos except git clones.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      paperlib:
+        description: "Also try the formal-papers (PaperLib, Lean v4.36.0) job"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: style lint + certificates
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema==4.23.0
+      - name: lint_style (drafts + templates)
+        run: |
+          shopt -s nullglob globstar
+          files=(drafts/formal-conjectures/**/*.lean drafts/formal-papers/**/*.lean templates/lean/*.lean)
+          python3 scripts/lint_style.py "${files[@]}"
+      - name: cert_check (schemas, hashes, re-run checkers) + ledgers
+        run: python3 scripts/cert_check.py --ledgers --json cert-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cert-report
+          path: cert-report.json
+          if-no-files-found: ignore
+
+  lean:
+    name: build + check_draft (formal-conjectures pin)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      # Small, targeted caches only: Mathlib's compressed olean cache (keyed by the Mathlib rev)
+      # and the dependency checkouts + formal-conjectures oleans (keyed by the manifest).
+      # Mathlib's own unpacked build (~5 GB) is never cached; `lake exe cache get` restores it.
+      - name: Cache Mathlib olean archives
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/mathlib
+          key: mathlib-${{ hashFiles('lean/lake-manifest.json', 'lean/lean-toolchain') }}
+          restore-keys: mathlib-
+      - name: Cache Lake packages (without Mathlib build)
+        uses: actions/cache@v4
+        with:
+          path: |
+            lean/.lake/packages
+            !lean/.lake/packages/mathlib/.lake/build
+          key: lake-pkgs-${{ hashFiles('lean/lake-manifest.json', 'lean/lean-toolchain') }}
+
+      - name: Resolve deps + fetch Mathlib cache
+        working-directory: lean
+        run: |
+          lake env true
+          lake exe cache get
+      - name: Build lean/ (FormalConjecturesUtil smoke root)
+        working-directory: lean
+        run: lake build
+
+      - name: check_draft on drafts/formal-conjectures/**/*.lean and templates
+        run: |
+          shopt -s nullglob globstar
+          mkdir -p reports
+          fail=0
+          echo "| draft | result | decls | problems |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          run() {
+            local f="$1"; shift
+            local out="reports/$(echo "$f" | tr '/' '_').json"
+            if scripts/check_draft.sh "$f" --out "$out" "$@" > /dev/null; then r=PASS; else r=FAIL; fail=1; fi
+            python3 - "$out" "$f" "$r" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, sys
+          rep, f, r = sys.argv[1:]
+          try:
+              d = json.load(open(rep))
+              print(f"| `{f}` | {r} | {len(d['declarations'])} | {'; '.join(d['problems'])[:300]} |")
+          except Exception as e:
+              print(f"| `{f}` | {r} | - | no report ({e}) |")
+          PY
+          }
+          for f in drafts/formal-conjectures/**/*.lean templates/lean/FormalConjecturesProblem.lean; do run "$f"; done
+          for f in templates/lean/FormalPapersWork.lean; do run "$f" --mode fp; done
+          exit $fail
+      - name: dup_check smoke test (offline, against the pinned checkout)
+        run: python3 scripts/dup_check.py --no-gh "Andrews Curtis" "slice ribbon"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: check-draft-reports
+          path: reports/
+          if-no-files-found: ignore
+
+  paperlib:
+    name: formal-papers drafts (PaperLib v4.36.0, manual)
+    if: github.event_name == 'workflow_dispatch' && inputs.paperlib
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve deps + fetch caches (never compile Mathlib/TauCeti/PaperLib from scratch)
+        working-directory: lean-paperlib
+        run: |
+          lake env true
+          lake exe cache get
+          df -h /
+      - name: Build smoke root
+        working-directory: lean-paperlib
+        run: lake build
+      - name: check_draft --project lean-paperlib on drafts/formal-papers/**/*.lean
+        run: |
+          shopt -s nullglob globstar
+          fail=0
+          for f in drafts/formal-papers/**/*.lean; do
+            scripts/check_draft.sh --project lean-paperlib "$f" > /dev/null || fail=1
+          done
+          exit $fail

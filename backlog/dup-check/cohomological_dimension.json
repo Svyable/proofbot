@@ -1,0 +1,384 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "cohomological dimension",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [
+    {
+     "file": "FormalConjectures/Other/SymbolLengthMilnorKTheory.lean",
+     "line": 57,
+     "text": "* $\\mathbb{C}(x_1, \\dots, x_m)$ has cohomological dimension $m$ [Serre1997, Ch. II, §4.2], so",
+     "kind": "mention"
+    }
+   ],
+   "fc_content_total": 1,
+   "fp_paths": [
+    "PaperLib/AlgebraicTopology/ChromaticHomotopy/BrauerCohomology/CohomologicalDimension.lean",
+    "PaperLib/FieldTheory/GaloisCohomology/CohomologicalDimension.lean",
+    "PaperLib/NumberTheory/Iwasawa/UnramifiedCohomologicalDimension.lean",
+    "PaperLib/RepresentationTheory/Homological/RelativeProjectivity/CohomologicalDimension.lean",
+    "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension.lean",
+    "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension/AbsoluteGaloisGroup.lean",
+    "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension/RootsOfUnity.lean",
+    "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension/Strict.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Basic.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/BoundedExponent.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Basic.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/ChangeOfGroup.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/ClassIdentification.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/CoprimeRestriction.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Cyclic/FirstCohomology.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Cyclic/Kernel.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Cyclic/SecondCohomology.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Extension.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Inflation.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Map.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Naturality.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/PGroup/Basic.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/PGroup/FirstCohomology.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Quotient.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Sylow.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Transfer/Basic.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Transfer/StrictDimension.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClosedSubgroup.lean",
+    "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Comparison.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Algebra/ArithmeticGroups/WellRoundedRetract/WellRoundedSynthesis.lean",
+     "line": 425,
+     "text": "theorem torsionFree_spine_cohomological_dimension_bound {G : Type} [Group G] [IsMulTorsionFree G]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Algebra/KTheory/NeatCongruence/VirtualCohomologicalDim.lean",
+     "line": 20,
+     "text": "# Cohomological Dimension, Virtual Cohomological Dimension, and Borel–Serre Invariants",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/Cohomology/Acyclicity.lean",
+     "line": 25,
+     "text": "# Acyclic Sheaves, Cohomological Dimension, and Quasi-Affine Serre Affineness",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/Cohomology/Etale/CurveGmVanishing.lean",
+     "line": 87,
+     "text": "theorem cohomologicalDimensionAt_absoluteGaloisGroup_le_one_of_isC1 (K : Type u) [Field K]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/Cohomology/Etale/EtaleTsenDim.lean",
+     "line": 191,
+     "text": "theorem cohomologicalDimensionAt_le_of_isAlgebraic {K E : Type u} [Field K] [Field E]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicGeometry/Cohomology/Etale/ProjBundle/EtaleAffineAcyclicity.lean",
+     "line": 48,
+     "text": "theorem cohomologicalDimensionAt_absoluteGaloisGroup_le_one_of_isC1 {K : Type u} [Field K]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/CellComplex/EssentialMap.lean",
+     "line": 19,
+     "text": "# Projective Boundary Truncation, Cohomological Dimension Bounds, and Essential Maps",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/ChromaticHomotopy/BrauerCohomology/CohomologicalDimension.lean",
+     "line": 22,
+     "text": "# Galois $\\ell$-Cohomological Dimension and Real / Separably Closed Norm Residue Specializations",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/SimplicialComplex/SphericalNeighborhood/CohomDimGluing.lean",
+     "line": 11,
+     "text": "# Cohomological Dimension Gluing and Spherical Neighborhood Witnesses",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/FieldTheory/ArtinSchreier/WittVectorCyclicPnTheory/WittFrobeniusDuality.lean",
+     "line": 1172,
+     "text": "theorem cohomologicalDimensionAt_le_one_of_charP :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/FieldTheory/GaloisCohomology/ArtinSchreier.lean",
+     "line": 30,
+     "text": "# Cohomological Artin–Schreier Theory and Characteristic-`p` Cohomological Dimension",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/FieldTheory/GaloisCohomology/CohomologicalDimension.lean",
+     "line": 21,
+     "text": "# Cohomological Dimension of Fields, Brauer Torsion, and Real Closed Rigidity",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/FieldTheory/GaloisCohomology/FiniteField.lean",
+     "line": 417,
+     "text": "theorem cohomologicalDimensionAt_absoluteGaloisGroup_of_finite (K : Type u) [Field K] [Finite K]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/FieldTheory/IsAlgClosed/BrauerC1.lean",
+     "line": 33,
+     "text": "# Brauer Group Vanishing, Tsen–Wedderburn, Reduced Norm Surjectivity, and Cohomological Dimension",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/FarrellCohomology/FarrellTate.lean",
+     "line": 91,
+     "text": "def HasVirtualCohomologicalDimensionLE (n : ℕ) : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Geometric/RightAngledArtin/DavisQuotientComplex.lean",
+     "line": 739,
+     "text": "theorem hasCohomDimLE_davisQuotientSpace_of_hasCohomologicalDimensionLE {V : Type}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Geometric/RightAngledArtin/DavisVcd.lean",
+     "line": 10,
+     "text": "# Exact Virtual Cohomological Dimension of Right-Angled Coxeter Groups",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Geometric/RightAngledArtin/DavisVcd/DimensionShift.lean",
+     "line": 18,
+     "text": "# Dimension Shifting and Virtual Cohomological Dimension Upper Bound",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/GroupTheory/Profinite/SemidirectFactor.lean",
+     "line": 445,
+     "text": "theorem IsFreeProP.cohomologicalDimensionAt_le_one (hG : IsFreeProP p G) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/EtaleDim/StrictHenselPush.lean",
+     "line": 50,
+     "text": "# Strict-Henselian Stalks of `j_*` and `R^q j_*` and Local Cohomological Dimension",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/EtaleDim/UnramifiedCoverDvr.lean",
+     "line": 875,
+     "text": "theorem cohomologicalDimensionAt_absoluteGaloisGroup_le_two {ℓ : ℕ} [hℓ : Fact ℓ.Prime]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/GreenbergControl/ZpCohomologyBase.lean",
+     "line": 581,
+     "text": "theorem cohomologicalDimensionAt_padicInt_le_one (p : ℕ) [hp : Fact p.Prime] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/GreenbergControl/ZpCohomologyBound.lean",
+     "line": 648,
+     "text": "theorem cohomologicalDimensionAt_multiplicative_zmod_eq_top (p : ℕ) [hp : Fact p.Prime] :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/KummerEtaleBockstein/UnramifiedTateCoker.lean",
+     "line": 27,
+     "text": "# Unramified Tate Twist Bockstein Tower, Universal Coefficients, and Cohomological Dimension",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/Iwasawa/TateTwistCohomology/ProcyclicBase.lean",
+     "line": 727,
+     "text": "theorem cohomologicalDimensionAt_eq_one_of_isProP_procyclic {p : ℕ} [hp : Fact p.Prime]",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension/AbsoluteGaloisGroup.lean",
+     "line": 17,
+     "text": "# The cohomological dimension of the absolute Galois group of a local field",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/NumberTheory/ClassFieldTheory/Local/CohomologicalDimension/Strict.lean",
+     "line": 16,
+     "text": "# The strict cohomological dimension of the absolute Galois group of a local field",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/NumberTheory/LocalField/ProP/Free.lean",
+     "line": 21,
+     "text": "theorem a finitely generated pro-`p` group of cohomological dimension at most one is free.",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Basic.lean",
+     "line": 14,
+     "text": "# Cohomological dimension of a topological group",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/BoundedExponent.lean",
+     "line": 11,
+     "text": "# Testing cohomological dimension on modules of bounded exponent",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClassModule/Transfer/StrictDimension.lean",
+     "line": 18,
+     "text": "# The transfer to the pro-p class module in strict cohomological dimension two",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ClosedSubgroup.lean",
+     "line": 13,
+     "text": "# Cohomological dimension passes to closed subgroups",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Comparison.lean",
+     "line": 12,
+     "text": "# Cohomological dimension read on the explicit cohomology",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ContinuousMulEquiv.lean",
+     "line": 12,
+     "text": "# Cohomological dimension is invariant under topological group isomorphisms",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Corestriction.lean",
+     "line": 15,
+     "text": "# Corestriction in the top degree of strict cohomological dimension",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/ExponentP.lean",
+     "line": 14,
+     "text": "# Testing cohomological dimension on finite modules killed by p",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/FiniteQuotient.lean",
+     "line": 12,
+     "text": "# Testing cohomological dimension on simple representations of finite quotients",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/IndexNotDvd.lean",
+     "line": 15,
+     "text": "# Cohomological dimension and subgroups of index prime to `p`",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/IntegralCriterion.lean",
+     "line": 14,
+     "text": "# The strict cohomological dimension through integral coefficients",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/OpenSubgroup.lean",
+     "line": 13,
+     "text": "# Cohomological dimension of an open subgroup",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Restriction.lean",
+     "line": 12,
+     "text": "# Cohomological dimension and subgroups with injective restriction",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Simple.lean",
+     "line": 16,
+     "text": "# Testing cohomological dimension on finite simple modules",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/SingleDegree.lean",
+     "line": 13,
+     "text": "# Cohomological dimension is detected in a single degree",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Strict.lean",
+     "line": 14,
+     "text": "# The strict cohomological dimension exceeds the ordinary one by at most one",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/Torsion.lean",
+     "line": 12,
+     "text": "# Cohomological dimension tested on torsion coefficients",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/CohomologicalDimension/TrivialFp.lean",
+     "line": 15,
+     "text": "# Cohomological dimension and trivial `𝔽_p` coefficients",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/RepresentationTheory/Homological/ContCohomology/FiniteCoefficients.lean",
+     "line": 337,
+     "text": "theorem cohomologicalDimensionLE_iff_forall_finite (hp : p ≠ 0) {n : ℕ} :",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Algebra/Group/Profinite/Demushkin/CohomologicalDimension.lean",
+     "line": 12,
+     "text": "# The cohomological dimension of a Demushkin group",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Algebra/Group/Profinite/EmbeddingProblem/CohomologicalDimension.lean",
+     "line": 12,
+     "text": "# Cohomological dimension at most one is projectivity",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Algebra/Group/Profinite/Free/ClosedSubgroup.lean",
+     "line": 79,
+     "text": "theorem exists_convergesToOne_continuousMulEquiv_of_cohomologicalDimensionAt_le_one_of_isClosed",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 81,
+   "prs": [],
+   "issues": [
+    {
+     "number": 1794,
+     "state": "open",
+     "title": "Eilenberg-Ganea Conjecture",
+     "updatedAt": "2026-01-23T13:10:38Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/1794",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 1818,
+     "state": "open",
+     "title": "Serre's Conjecture II",
+     "updatedAt": "2026-01-23T13:13:16Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/1818",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 5545,
+     "state": "closed",
+     "title": "Symbol length of Milnor K-theory mod p of ℂ(x₁, …, xₘ) (Becher–Hoffmann, Krashen)",
+     "updatedAt": "2026-09-23T01:07:37Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/5545",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

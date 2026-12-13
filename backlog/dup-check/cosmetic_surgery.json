@@ -1,0 +1,46 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "cosmetic surgery",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/SurgeryObstructions/Witnesses.lean",
+     "line": 512,
+     "text": "public theorem CosmeticSurgeryConjecture.not_isPurelyCosmetic_of_ne",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/DehnSurgery/UnknotCosmetic.lean",
+     "line": 12,
+     "text": "# Complete Unknot Surgery Classification and Cosmetic Surgery Sharpness",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/DehnSurgery/Homology.lean",
+     "line": 45,
+     "text": "cosmetic-surgery consequences.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/LowDimTopology/DehnSurgery/Cosmetic.lean",
+     "line": 250,
+     "text": "def CosmeticSurgeryConjecture : Prop :=",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 3,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

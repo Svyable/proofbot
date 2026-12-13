@@ -1,0 +1,58 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Milnor conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/AlgebraicTopology/ChromaticHomotopy/NormResidue.lean",
+     "line": 777,
+     "text": "@[megatheorem_corollary] theorem milnor_conjecture_bijective (h2 : IsUnit (2 : F)) (n : ℕ) :",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/NumberTheory/LSeries/ChowlaMilnor.lean",
+     "line": 10,
+     "text": "# The Chowla–Milnor Conjecture, Odd Character Modulo 4, and Gun–Murty–Rath Equivalence",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Polynomial/UnicriticalPreperiodic.lean",
+     "line": 64,
+     "text": "unicritical polynomial, preperiodic point, critical orbit, Milnor conjecture, Gauss lemma",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/Milnor.lean",
+     "line": 13,
+     "text": "# The Milnor conjecture for grid knots",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/FullTwist.lean",
+     "line": 57,
+     "text": "number, and the Milnor conjecture `u(T_{p,q}) = (p - 1) (q - 1) / 2`.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Grid/TorusLink/UnknottingNumber.lean",
+     "line": 22,
+     "text": "`u(T_{P,Q}) ≤ (P - 1) (Q - 1) / 2` of the Milnor conjecture for `Q ≡ 1 mod P`. This covers the",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 3,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

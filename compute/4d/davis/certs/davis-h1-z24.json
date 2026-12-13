@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "davis-h1-z24",
+  "created": "2026-12-06T19:45:00Z",
+  "author": "ProofBot (model-assisted)",
+  "claim_ids": [
+    "davis.h1"
+  ],
+  "summary": "First homology of the Davis 120-cell manifold, from the recorded 60-generator / 144-relator pi1 presentation built by davis_build.py.",
+  "inputs": [
+    {
+      "name": "pi1 presentation",
+      "path": "compute/4d/davis/davis_pi1.json",
+      "sha256": "cf656b1881bce7376fb170e2eff1b3885d071824606c2a2648d169224cff7b58",
+      "description": "Output of davis_build.py (120-cell, translation gluing of opposite facets)."
+    }
+  ],
+  "software": [
+    {
+      "name": "python",
+      "version": ">=3.10 (stdlib only for the checker)"
+    },
+    {
+      "name": "sympy",
+      "version": "unpinned in the original run (producer only)",
+      "source": "compute/4d/davis/davis_h1.py"
+    }
+  ],
+  "producer": {
+    "command": "cd compute/4d/davis && python davis_h1.py",
+    "commit": "4151017"
+  },
+  "outputs": [
+    {
+      "name": "H1",
+      "value": "Z^24 (torsion-free)"
+    }
+  ],
+  "conclusion": "H1(Davis manifold; Z) = Z^24, torsion-free, as computed from the recorded presentation.",
+  "result_kind": "EXACT",
+  "checker": {
+    "command": "python3 compute/4d/davis/check_davis_h1.py compute/4d/davis/davis_pi1.json --expect-rank 24",
+    "timeout_s": 120,
+    "requires": [],
+    "expect_stdout_regex": "^CHECK PASS$",
+    "independent_of_producer": true
+  },
+  "notes": "Scope: certifies the homology of the recorded presentation only. That davis_pi1.json presents pi1 of the Davis manifold rests on davis_build.py (not re-checked here). The value agrees with Ratcliffe-Tschantz (2001) as cited in reviews/4d-topology-triage/03-hyperbolic-symplectic.md; that paper was not re-read for this certificate. Seed certificate for the pipeline."
+}

@@ -1,0 +1,77 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Andrews Curtis",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [
+    "FormalConjectures/Wikipedia/AndrewsCurtis.lean"
+   ],
+   "fc_content": [
+    {
+     "file": "FormalConjectures/Wikipedia/AndrewsCurtis.lean",
+     "line": 21,
+     "text": "# The Andrews-Curtis conjecture",
+     "kind": "decl"
+    },
+    {
+     "file": "FormalConjectures/Subsets/FC100OpenSet2.lean",
+     "line": 57,
+     "text": "public import FormalConjectures.Wikipedia.AndrewsCurtis",
+     "kind": "mention"
+    }
+   ],
+   "fc_content_total": 2,
+   "fp_paths": [
+    "PaperLib/GroupTheory/Presentation/AndrewsCurtis.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/GroupTheory/Presentation/AndrewsCurtis.lean",
+     "line": 10,
+     "text": "# Balanced Presentations, Andrews--Curtis Moves, and the Andrews--Curtis Conjecture",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/MorseHandle/CerfBirthDeathTwoHandle/HandleBirthDeath.lean",
+     "line": 35,
+     "text": "# Handle Chain Complexes, Cerf Birth-Death Moves, Handleslides, and Andrews-Curtis Presentations",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 2,
+   "prs": [
+    {
+     "number": 4625,
+     "state": "merged",
+     "title": "feat(Wikipedia): formalize the Andrews-Curtis conjecture",
+     "updatedAt": "2026-08-29T16:44:24Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/4625",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [
+    {
+     "number": 1909,
+     "state": "open",
+     "title": "Kourovka 1.12 - Triviality Problem for Balanced Presentations",
+     "updatedAt": "2026-01-30T09:52:53Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/1909",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 2144,
+     "state": "closed",
+     "title": "Andrews–Curtis conjecture",
+     "updatedAt": "2026-08-29T16:44:25Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/2144",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

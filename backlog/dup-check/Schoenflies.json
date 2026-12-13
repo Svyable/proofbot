@@ -1,0 +1,334 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Schoenflies",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/Topology/SurfaceMappingClass/PlanarSchoenflies.lean",
+    "TauCeti/Analysis/Complex/Conformal/Jordan/Schoenflies.lean",
+    "TauCeti/Topology/Circle/Schoenflies.lean",
+    "TauCeti/Topology/Schoenflies/Collapse.lean",
+    "TauCeti/Topology/Schoenflies/Components.lean",
+    "TauCeti/Topology/Schoenflies/Disc.lean",
+    "TauCeti/Topology/Schoenflies/Hemisphere.lean",
+    "TauCeti/Topology/Schoenflies/LocallyFlat.lean",
+    "TauCeti/Topology/Schoenflies/NormedSpace.lean",
+    "TauCeti/Topology/Schoenflies/SphereBoundsBall.lean",
+    "TauCeti/Topology/Schoenflies/Standard.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/GroupTheory/HyperbolicProjectionHierarchy/LowComplexity/BigonShear.lean",
+     "line": 648,
+     "text": "private lemma exists_normalized_schoenflies_upperBigon {γ : ℝ → ℂ} (hγ_cont : Continuous γ)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/SmirnovApprox.lean",
+     "line": 6,
+     "text": "# Schoenflies Collars, Bumped Domains, and Hexagonal Jordan Approximations",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/SmirnovCorners.lean",
+     "line": 239,
+     "text": "@[expose] def spherePt (w : ℂ) : ℂ := S.schoenflies.symm (S.φInv w)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/JordanCurve/ArcCrossing.lean",
+     "line": 729,
+     "text": "private lemma circleSeparates_of_schoenflies {C : Set ℂ} {a b c d : ℂ} {e : ℂ ≃ₜ ℂ}",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/Stabilization/ThreeManifolds.lean",
+     "line": 21,
+     "text": "# Topological $h$-Cobordism Rigidity, Schoenflies, and Geometric 3-Manifold Rigidity",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/Surface/SphereRecognition.lean",
+     "line": 31,
+     "text": "# Homological Recognition and Jordan--Schoenflies Separation of the Two-Sphere",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/SurfaceMappingClass/PlanarBigon.lean",
+     "line": 10,
+     "text": "# Jordan-Disk Schoenflies, Crosscut Isotopy, and Planar Bigon Push",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/SurfaceMappingClass/PlanarSchoenflies.lean",
+     "line": 17,
+     "text": "# Planar Schoenflies Extensions and Disk Crosscut Isotopy",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Topology/SurfaceMappingClass/SurfaceChartGraph.lean",
+     "line": 39,
+     "text": "theorem exists_schoenflies_split_ball {K F : Set ℂ} (hK : TauCeti.IsJordanCurve K)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Combinatorics/PlanarExtremal/FaceBoundarySides.lean",
+     "line": 21,
+     "text": "non-bridge edges (multiplicity `1` on two distinct faces via Schoenflies cycle separation) and",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/PlanarExtremal/FaceLocalChart.lean",
+     "line": 17,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/StructuralDecomposition/CyPlanarContract.lean",
+     "line": 8,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/StructuralDecomposition/PlanarCollapse.lean",
+     "line": 10,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Combinatorics/StructuralDecomposition/PlanarFaces.lean",
+     "line": 10,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/GroupTheory/HyperbolicProjectionHierarchy/LowComplexity/CurveSmoothing.lean",
+     "line": 16,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/FloerHomology/SliceConcordance.lean",
+     "line": 402,
+     "text": "Alexander–Schoenflies / disc-ambient-isotopy theorem in `S³`): every smooth knot `K : S¹ → S³` of",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/HexCrossing.lean",
+     "line": 17,
+     "text": "Jordan crossing intersection theorem `jordan_crossing_inter` via the Schoenflies theorem and",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/HexJordan.lean",
+     "line": 4,
+     "text": "public import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/SmirnovBridge.lean",
+     "line": 177,
+     "text": "have himg_eq : S.schoenflies '' (sp '' SA) = S.φInv '' SA := by",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/SmirnovCompact.lean",
+     "line": 628,
+     "text": "rw [PaperLib.Probability.CardyChart.schoenflies_spherePt S w] at hwalk",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Probability/SpinGlassConformalKPZ/SmirnovHolomorphic.lean",
+     "line": 1408,
+     "text": "rw [PaperLib.Probability.CardyChart.schoenflies_spherePt S (markPt t)] at hwalk",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/JordanCurve/AnnulusStraightening.lean",
+     "line": 13,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/JordanCurve/Enclosure.lean",
+     "line": 7,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/JordanCurve/GridSeparation.lean",
+     "line": 14,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/JordanCurve/JordanDomainCover.lean",
+     "line": 17,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/Complex/Conformal/Jordan/Approach.lean",
+     "line": 21,
+     "text": "lemma, avoiding the Jordan curve theorem and Schoenflies.",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Analysis/Complex/Conformal/Jordan/Schoenflies.lean",
+     "line": 18,
+     "text": "# The Schoenflies theorem",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Circle/Schoenflies.lean",
+     "line": 21,
+     "text": "# The generalized Schoenflies theorem in dimension one",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/Disc.lean",
+     "line": 17,
+     "text": "# Brown's generalized Schoenflies theorem",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/LocallyFlat.lean",
+     "line": 13,
+     "text": "# The generalized Schoenflies theorem for locally flat spheres",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/NormedSpace.lean",
+     "line": 16,
+     "text": "# The generalized Schoenflies theorem in finite-dimensional real normed spaces",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/Standard.lean",
+     "line": 13,
+     "text": "# Simultaneous Schoenflies straightening",
+     "kind": "decl"
+    },
+    {
+     "file": "TauCeti/AlgebraicTopology/Singular/InvarianceOfDomain.lean",
+     "line": 73,
+     "text": "* M. Brown, *A proof of the generalized Schoenflies theorem*, Bull. Amer. Math. Soc. 66 (1960),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/Complex/Conformal/Jordan/Complement.lean",
+     "line": 30,
+     "text": "particular the closed-disc form of the Schoenflies theorem.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/Complex/Conformal/PrimeEnd/Crosscut/Decomposition.lean",
+     "line": 22,
+     "text": "identified common edges and boundary arcs. Schoenflies identifies each cell with a closed disc.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Analysis/Contour/Winding/Number/Jordan.lean",
+     "line": 8,
+     "text": "public import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/LocallyFlat/Brown.lean",
+     "line": 33,
+     "text": "The global product neighbourhood is the structural input to the generalized Schoenflies and",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/LocallyFlat/ClosedInterval.lean",
+     "line": 30,
+     "text": "* M. Brown, *A proof of the generalized Schoenflies theorem*, Bull. Amer. Math.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/LocallyFlat/Cone.lean",
+     "line": 12,
+     "text": "import TauCeti.Analysis.Complex.Conformal.Jordan.Schoenflies",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/LocallyFlat/Sphere.lean",
+     "line": 51,
+     "text": "* M. Brown, *A proof of the generalized Schoenflies theorem*, Bull. Amer. Math. Soc. 66 (1960),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/LocallyFlat/TwoEuclideanOpens.lean",
+     "line": 22,
+     "text": "supplies the part of that argument which precedes Brown's generalized Schoenflies theorem.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Geometry/Manifold/Morse/TwoCriticalPoints.lean",
+     "line": 60,
+     "text": "* M. Brown, *A proof of the generalized Schoenflies theorem*, Bull. Amer. Math. Soc. 66 (1960),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/SeifertSurface/Basic.lean",
+     "line": 57,
+     "text": "Schoenflies theorem, and is not proved here.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/CellularSet/Basic.lean",
+     "line": 41,
+     "text": "Schoenflies theorem recognizes the closures of the complementary regions of a bicollared sphere as",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/CellularSet/InverseSet/Normed.lean",
+     "line": 38,
+     "text": "These are steps in Brown's proof of the generalized Schoenflies theorem. There, the map of the",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/CellularSet/InverseSet/Sphere.lean",
+     "line": 28,
+     "text": "generalized Schoenflies theorem. Brown deduces from it that both inverse sets of a map of `Sⁿ` onto",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/CellularSet/Quotient.lean",
+     "line": 28,
+     "text": "This is the step of M. Brown's proof of the generalized Schoenflies theorem in which a map of a",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/CellularSet/Sphere.lean",
+     "line": 51,
+     "text": "* M. Brown, *A proof of the generalized Schoenflies theorem*, Bull. Amer. Math. Soc. 66 (1960),",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/Collapse.lean",
+     "line": 34,
+     "text": "This is the map with which M. Brown proves the generalized Schoenflies theorem: once the two outer",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/Topology/Schoenflies/Components.lean",
+     "line": 13,
+     "text": "import TauCeti.Topology.Circle.Schoenflies",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 53,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "overall": "IN-FLIGHT",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Novikov conjecture",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [
+    {
+     "file": "PaperLib/AlgebraicTopology/Singular/SteenrodHomology.lean",
+     "line": 50,
+     "text": "* S. C. Ferry, *Remarks on Steenrod homology*, in *Novikov Conjectures, Index Theorems and",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/AlgebraicTopology/Singular/SteenrodHomologyMaps.lean",
+     "line": 62,
+     "text": "* J. Milnor, *On the Steenrod homology theory*, in *Novikov Conjectures, Index Theorems and",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/CStarAlgebra/KasparovAssembly/AssemblyIndex.lean",
+     "line": 80,
+     "text": "* G. G. Kasparov, *Equivariant $KK$-theory and the Novikov conjecture*, Invent. Math. **91**",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Analysis/CStarAlgebra/KasparovAssembly/KasparovBimodule/Homotopy.lean",
+     "line": 57,
+     "text": "* G. G. Kasparov, *Equivariant KK-theory and the Novikov conjecture*, Invent. Math. **91**",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/Coarse/RoeStructureAlgebra.lean",
+     "line": 90,
+     "text": "- G. Yu, *The Novikov conjecture for groups with finite asymptotic dimension*,",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 5,
+   "prs": [
+    {
+     "number": 1361,
+     "state": "closed",
+     "title": "Adding Novikov conjecture to the list",
+     "updatedAt": "2025-12-09T14:43:49Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/1361",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [
+    {
+     "number": 1359,
+     "state": "open",
+     "title": "Novikov Conjecture:invariance of higher signatures",
+     "updatedAt": "2025-12-08T17:30:39Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/1359",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "IN-FLIGHT"
+  }
+ ]
+}

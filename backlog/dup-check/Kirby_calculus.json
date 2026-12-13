@@ -1,0 +1,116 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Kirby calculus",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/LowDimTopology/KirbyCalculus/FennRourkeLinkingForm/KirbyDiscriminantForm.lean",
+    "PaperLib/LowDimTopology/KirbyCalculus/LinkFillingSlopeInterop/LinkDehnFillingMeridianSlopeGluingBridge.lean",
+    "PaperLib/LowDimTopology/KirbyCalculus/SignedPlumbingLatticeInterop/SignedLatticeBridge.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/KnotTheory/Concordance/ConnectedSum/Concordance.lean",
+     "line": 83,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/KnotTheory/Slice/ShakeGenus.lean",
+     "line": 80,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus* (1999), Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/DehnSurgery/LinkFilling.lean",
+     "line": 96,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/BauerFurutaMonopole.lean",
+     "line": 121,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/FourManifoldClassification.lean",
+     "line": 114,
+     "text": "- R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/FourManifoldIrreducibility.lean",
+     "line": 83,
+     "text": "- R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/FourManifold/IntersectionFormRokhlin/UnimodularFormParity.lean",
+     "line": 66,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, AMS, 1999.",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/HeegaardFloer/SurgeryPlumbingInterop/SlopePlumbingHomology.lean",
+     "line": 82,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus* (1999), Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/KirbyCalculus/FennRourkeLinkingForm/KirbyDiscriminantForm.lean",
+     "line": 1090,
+     "text": "/-- **Invariance of the discriminant linking form and signature under Kirby calculus**. -/",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/LowDimTopology/Plumbing/DiscriminantGroup/BlowUp.lean",
+     "line": 68,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus* (1999), Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "PaperLib/Topology/Manifold/FourManifoldBounds.lean",
+     "line": 80,
+     "text": "* R. E. Gompf and A. I. Stipsicz, *4-Manifolds and Kirby Calculus*, Graduate Studies in",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/GaussCode/FramedUnbased.lean",
+     "line": 17,
+     "text": "*4-Manifolds and Kirby Calculus*, Section 4.5.",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Markov/Components.lean",
+     "line": 24,
+     "text": "moves; R. Gompf and A. Stipsicz, *4-Manifolds and Kirby Calculus*, Section 4.5, for integer",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/Markov/Framed.lean",
+     "line": 30,
+     "text": "* R. Gompf and A. Stipsicz, *4-Manifolds and Kirby Calculus*, Section 4.5 (integer framings",
+     "kind": "mention"
+    },
+    {
+     "file": "TauCeti/KnotTheory/PDCode/Basic.lean",
+     "line": 37,
+     "text": "convention follows R. Gompf and A. Stipsicz, *4-Manifolds and Kirby Calculus*, GSM 20, Section 4.5,",
+     "kind": "mention"
+    }
+   ],
+   "fp_content_total": 11,
+   "prs": [],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}

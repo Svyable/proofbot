@@ -1,0 +1,35 @@
+# ProofBot formal-papers checking project (separate from ../lean on purpose).
+#
+# formal-papers / PaperLib is on Lean v4.36.0 with Mathlib v4.36.0 + TauCeti + cslib, while
+# formal-conjectures is on Lean v4.33.1 with Mathlib v4.33.1. One Lake workspace can only have
+# one toolchain and one Mathlib, so the two cannot be dependencies of the same project.
+# This project mirrors a real formal-papers-2026 work package (arxiv/2601.00032) exactly:
+# same leanOptions, same `PaperLib` require at tag v4.36.0, same manifest pins.
+name = "proofbot_papers"
+defaultTargets = ["ProofbotPapers"]
+platformIndependent = true
+enableArtifactCache = true
+restoreAllArtifacts = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warn.sorry = true
+warningAsError = true
+weak.linter.flexible = true
+weak.linter.mathlibStandardSet = true
+weak.linter.sorryStatement = true
+weak.linter.structurePropField = true
+weak.linter.style.header = false
+weak.linter.style.longFile = 1500
+weak.linter.style.longFileDefValue = 1500
+
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "ProofbotPapers"

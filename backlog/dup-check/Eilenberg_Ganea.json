@@ -1,0 +1,38 @@
+{
+ "overall": "IN-FLIGHT",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Eilenberg Ganea",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [],
+   "fp_content": [],
+   "fp_content_total": 0,
+   "prs": [],
+   "issues": [
+    {
+     "number": 1794,
+     "state": "open",
+     "title": "Eilenberg-Ganea Conjecture",
+     "updatedAt": "2026-01-23T13:10:38Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/1794",
+     "repo": "google-deepmind/formal-conjectures"
+    },
+    {
+     "number": 202,
+     "state": "closed",
+     "title": "tracking problem list: Wikipedia, Algebra",
+     "updatedAt": "2026-01-23T13:15:16Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/issues/202",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "errors": [],
+   "verdict": "IN-FLIGHT"
+  }
+ ]
+}

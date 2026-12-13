@@ -1,0 +1,203 @@
+{
+ "overall": "UPSTREAM",
+ "checked": "2026-12-06",
+ "results": [
+  {
+   "keyword": "Rokhlin",
+   "fc_checkout": "formal-conjectures @ e1528c85",
+   "fp_checkout": "formal-papers PaperLib @ 91adefe6 + TauCeti v4.36.0",
+   "fc_paths": [],
+   "fc_content": [],
+   "fc_content_total": 0,
+   "fp_paths": [
+    "PaperLib/Dynamics/Amenable/UniformRokhlin/CastleStep.lean",
+    "PaperLib/Dynamics/Amenable/UniformRokhlin/KerrSzabo.lean",
+    "PaperLib/Dynamics/Amenable/UniformRokhlin/SmallBoundary.lean",
+    "PaperLib/Dynamics/Ergodic/CubeRokhlinTower.lean",
+    "PaperLib/Dynamics/Ergodic/JewettKriegerFdn/RokhlinTowerUniformPartitions.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/AlpernStage.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/AlpernStep.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/Basic.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/ContinuousAperiodic.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/ContinuousFlow.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/CountableAlpern.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/DiscreteFlow.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/InducedMap.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/KalikowTower.lean",
+    "PaperLib/Dynamics/Ergodic/RokhlinAlpern/SetwiseFrobenius.lean",
+    "PaperLib/Dynamics/IntervalMap/RokhlinFormula.lean",
+    "PaperLib/Dynamics/Teichmuller/RauzyVeech/RokhlinCone.lean",
+    "PaperLib/LowDimTopology/Casson/SU2TraceVarietyBrieskorn/BrieskornCassonRokhlin.lean",
+    "PaperLib/LowDimTopology/FourManifold/CharacteristicWuRokhlin/WuSignatureCongruence.lean",
+    "PaperLib/LowDimTopology/FourManifold/IntersectionFormRokhlin/UnimodularFormParity.lean",
+    "PaperLib/MeasureTheory/PiSystem/StandardBorelDisintegrate/RokhlinKernelDisintegration.lean"
+   ],
+   "fp_content": [
+    {
+     "file": "PaperLib/Dynamics/Amenable/UniformRokhlin/KerrSzabo.lean",
+     "line": 21,
+     "text": "# The Kerr–Szabó Theorem: From Small Boundary Property to Uniform Rokhlin Property",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Amenable/UniformRokhlin/SmallBoundary.lean",
+     "line": 173,
+     "text": "def HasUniformRokhlinProperty : Prop :=",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/BilateralExtension.lean",
+     "line": 12,
+     "text": "# Rokhlin's Bilateral Natural Extension",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/CubeRokhlinTower.lean",
+     "line": 15,
+     "text": "# Cube Ergodic Averages and the $\\mathbb{Z}^n$ Rokhlin Tower Theorem",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/Exactness.lean",
+     "line": 22,
+     "text": "# Rokhlin Exactness, Mixing Hierarchy, Covering Criteria, and Density Uniqueness",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/HalmosMetric.lean",
+     "line": 12,
+     "text": "# Halmos Metric, Aperiodicity, and Rokhlin Towers on Measure-Algebra Automorphisms",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/JewettKriegerFdn/RokhlinTowerUniformPartitions.lean",
+     "line": 16,
+     "text": "# Rokhlin Towers and Uniform Word Frequencies in Ergodic Systems",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/JewettKriegerFdn/UniformBlockRefinement.lean",
+     "line": 67,
+     "text": "noncomputable def spacerTilingCode (e : X ≃ᵐ X) {H N : ℕ} (T : RokhlinTower e H)",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/KolmogorovSinai/GroupActionEntropy.lean",
+     "line": 9,
+     "text": "# Abramov–Rokhlin Formula and Ordered-Group Past-Conditioning Formula",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/KolmogorovSinai/ShapiraTower.lean",
+     "line": 10,
+     "text": "# Shapira's Open-Cover Entropy Formula: Rokhlin–Kakutani Painting Infrastructure",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/RankOne/Basic.lean",
+     "line": 15,
+     "text": "# Rokhlin-Tower Rank-One Automorphisms and Weak-$G_\\delta$ Structure",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/Rigidity.lean",
+     "line": 890,
+     "text": "theorem Ergodic.exists_rokhlin_tower_of_isAtomless {Ω : Type*} [MeasurableSpace Ω]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/RokhlinAlpern/AlpernStep.lean",
+     "line": 21,
+     "text": "theorem (`PaperLib.Dynamics.Ergodic.RokhlinAlpern.CountableAlpern`): given a finite stage `cur`",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/RokhlinAlpern/Basic.lean",
+     "line": 9,
+     "text": "# Aperiodicity, Halmos's Anti-Collision Lemma, Rokhlin's Lemma, and Alpern Multitowers",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/RokhlinAlpern/ContinuousFlow.lean",
+     "line": 9,
+     "text": "# Cross-Section Disintegration and Lind's Continuous Rokhlin Tower Theorem",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/SkewExtension/Disintegration.lean",
+     "line": 13,
+     "text": "# Rokhlin Disintegration and Cocycles for Skew-Product Automorphisms",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Ergodic/Subsequence/FlowConze.lean",
+     "line": 50,
+     "text": "private lemma exists_rokhlin_tower_coord {X : Type*} [MeasurableSpace X]",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/HyperbolicMarkovCoding/BranchEntropy.lean",
+     "line": 12,
+     "text": "# One-Sided Markov Branch Entropy, Rokhlin's Formula, and Single-Step Pinsker Inequality",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/IntervalMap/BranchEntropy.lean",
+     "line": 15,
+     "text": "# General Branch Entropy, Rokhlin's Formula, KL Free-Energy Identity, and Branch Pinsker Inequality",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/IntervalMap/RokhlinFormula.lean",
+     "line": 14,
+     "text": "# Rokhlin's Entropy Formula for Piecewise $C^1$ Measure-Preserving Interval Maps",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/OrbitEquivalence/ClopenCastle.lean",
+     "line": 14,
+     "text": "# Clopen Castles, Almost Finiteness, and Kakutani–Rokhlin Partitions",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/OrbitEquivalence/MassTransport.lean",
+     "line": 12,
+     "text": "# Mass Transport Principle and Turbo-Rokhlin Coloring",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Random/PullbackAttractorSkewProd/SkewFiberEntropy.lean",
+     "line": 22,
+     "text": "# Conditional Sub-σ-Algebra Entropy and Abramov–Rokhlin Skew-Product Fiber Entropy",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Teichmuller/IntervalExchange/FirstReturn.lean",
+     "line": 8,
+     "text": "# Rauzy–Veech First-Return Realization, Rokhlin Towers, and Invariant Measures",
+     "kind": "decl"
+    },
+    {
+     "file": "PaperLib/Dynamics/Teichmuller/RauzyVeech/RokhlinCone.lean",
+     "line": 8,
+     "text": "# Rokhlin Measure Cone Cocycle and Measure-Vector Injectivity",
+     "kind": "decl"
+    }
+   ],
+   "fp_content_total": 96,
+   "prs": [
+    {
+     "number": 7764,
+     "state": "open",
+     "title": "feat(Paper/RokhlinMultipleMixing): add Rokhlin's multiple-mixing problem",
+     "updatedAt": "2026-11-04T23:28:16Z",
+     "url": "https://github.com/google-deepmind/formal-conjectures/pull/7764",
+     "repo": "google-deepmind/formal-conjectures"
+    }
+   ],
+   "issues": [],
+   "errors": [],
+   "verdict": "UPSTREAM"
+  }
+ ]
+}
