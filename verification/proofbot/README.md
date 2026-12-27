@@ -20,3 +20,13 @@ of every row in every root-containing set closed under ranked dependencies.
 With unique keys and Slice.check, this is exactly the least dependency closure.
 An extra isolated lemma now fails even if it is true. This is minimality for
 the supplied dependencies. A different proof could need fewer dependencies.
+
+## Incremental rechecking
+
+incremental(ledger, roots, edits) adds edits and dirty fields to the usual certificate.
+Supply all changed live IDs, including rows with changed premises or evidence and any
+new rows. Removed IDs require updating their consumers. Missing live references fail.
+Slice.exact_impact identifies dirty membership with a path from a live edit, including
+a zero-length path. This is structural invalidation. A cached claim still needs a
+validity argument for unchanged input and clean dependencies, as in Slice.rebuild.
+The checker cannot detect an edit omitted by the caller or verify external evidence.

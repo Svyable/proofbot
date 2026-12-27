@@ -30,3 +30,18 @@ def certificate(ledger, roots):
 if __name__ == "__main__":
     import sys
     print(json.dumps(certificate(json.load(sys.stdin), sys.argv[1:])))
+
+
+def incremental(ledger, roots, edits):
+    """Propagate edited IDs through the new live DAG in topological order."""
+    result = certificate(ledger,roots)
+    if isinstance(edits, str):
+        raise ValueError("expected a collection of IDs")
+    edits = set(edits)
+    if any(type(k) is not str or not k for k in edits):
+        raise ValueError("invalid edited ID")
+    dirty = {}
+    for r in result["rows"]:
+        if r["key"] in edits or any(k in dirty for k in r["deps"]):
+            dirty[r["key"]] = None
+    return dict(result, edits=sorted(edits), dirty=list(dirty))

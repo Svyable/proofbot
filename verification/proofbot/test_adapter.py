@@ -24,3 +24,11 @@ padded = dict(roots=['root'], rows=good['rows']+[dict(key='junk',rank=0,deps=[])
 assert run(padded)==1
 assert run(dict(roots=[], rows=[]))==0
 assert run(dict(roots=['root','junk'], rows=padded['rows']))==0
+
+from adapter import incremental
+update = incremental(ledger,['root'],['lemma'])
+assert update['dirty']==['lemma','root'] and run(update)==0
+for wrong in [['root'], ['lemma'], ['lemma','root','unused']]:
+    assert run(dict(update,dirty=wrong))==1
+assert run(incremental(ledger,['root'],['unused']))==0
+assert run(dict(update,edits=['root']))==1

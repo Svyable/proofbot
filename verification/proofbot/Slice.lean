@@ -101,3 +101,64 @@ theorem tight_iff (rows : List Row) (roots : List String) :
 example : tight [⟨"root", 1, []⟩, ⟨"padding", 0, []⟩] ["root"] = false := by decide
 
 end Slice
+
+namespace Slice
+
+/-- A live key reachable from an edited row by following uses. -/
+inductive Impact (rows : List Row) (edits : List String) : String → Prop
+  | seed (r : Row) : r ∈ rows → r.key ∈ edits → Impact rows edits r.key
+  | use (r : Row) : r ∈ rows → k ∈ r.deps → Impact rows edits k → Impact rows edits r.key
+
+/-- Check local equations for the proposed rebuild set, including absence of stray keys. -/
+def audit (rows : List Row) (edits dirty : List String) : Bool :=
+  dirty.all (fun k => rows.any fun r => r.key == k) &&
+    rows.all fun r => dirty.contains r.key ==
+      (edits.contains r.key || r.deps.any fun k => dirty.contains k)
+
+theorem audit_eq {rows : List Row} {edits dirty : List String}
+    (h : audit rows edits dirty = true) :
+    (∀ k ∈ dirty, ∃ r ∈ rows, r.key = k) ∧
+      ∀ r ∈ rows, (r.key ∈ dirty ↔ r.key ∈ edits ∨ ∃ k ∈ r.deps, k ∈ dirty) := by
+  simp [audit] at h
+  refine ⟨h.1, fun r hr => ?_⟩
+  have eq := congrArg (fun x => x = true) (h.2 r hr)
+  simpa using eq
+
+/-- Rank decrease excludes spurious self-supporting marks. -/
+theorem exact_impact {rows : List Row} {roots edits dirty : List String}
+    (valid : check rows roots = true) (h : audit rows edits dirty = true) (k : String) :
+    k ∈ dirty ↔ Impact rows edits k := by
+  obtain ⟨live, eq⟩ := audit_eq h
+  constructor
+  · intro hk
+    have aux (n : Nat) : ∀ r ∈ rows, r.rank < n → r.key ∈ dirty → Impact rows edits r.key := by
+      induction n with
+      | zero => intro r _ hr; omega
+      | succ n ih =>
+        intro r hr hn hd
+        rcases (eq r hr).mp hd with seed | ⟨j, hj, hit⟩
+        · exact .seed r hr seed
+        · obtain ⟨u, hu, rfl, lt⟩ := ((check_iff _ _).mp valid).2 r hr j hj
+          exact .use r hr hj (ih u hu (by omega) hit)
+    obtain ⟨r,hr,rfl⟩ := live k hk
+    exact aux _ r hr (Nat.lt_succ_self _) hk
+  · intro hit
+    induction hit with
+    | seed r hr he => exact (eq r hr).mpr (.inl he)
+    | use r hr hj _ ih => exact (eq r hr).mpr (.inr ⟨_,hj,ih⟩)
+
+/-- For unchanged rows reuse a valid cached fact. Rejustify only dirty rows. -/
+theorem rebuild {rows : List Row} {roots edits dirty : List String}
+    (hcert : audit rows edits dirty = true) (valid : check rows roots = true)
+    (claim : String → Prop) (cached : ∀ r ∈ rows, r.key ∉ edits → (∀ k ∈ r.deps, k ∉ dirty) → claim r.key)
+    (redo : ∀ r ∈ rows, r.key ∈ dirty → (∀ k ∈ r.deps, claim k) → claim r.key) :
+    ∀ k ∈ roots, claim k := by
+  apply sound valid
+  intro r hr deps
+  by_cases h : r.key ∈ dirty
+  · exact redo r hr h deps
+  · have eq := (audit_eq hcert).2 r hr
+    exact cached r hr (fun he => h (eq.mpr (.inl he)))
+      (fun k hk hd => h (eq.mpr (.inr ⟨k,hk,hd⟩)))
+
+end Slice
