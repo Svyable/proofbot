@@ -29,7 +29,7 @@ jobs:
       - name: Build CSLib dependency
         working-directory: .ci-cslib
         run: |
-          lake exe cache get Mathlib/Data/Set/Card.lean Mathlib/Order/WellFounded.lean Mathlib/Tactic/Linter/Style.lean Mathlib/Tactic/Common.lean Mathlib/Tactic/Lemma.lean Mathlib/Tactic/TypeStar.lean
+          lake exe cache get Mathlib.Data.Set.Card Mathlib.Order.WellFounded Mathlib.Tactic.Linter.Style Mathlib.Tactic.Common Mathlib.Tactic.Lemma Mathlib.Tactic.TypeStar
           lake build Cslib.Foundations.Relation.Termination
       - name: Test implementation and replay checked declarations
         working-directory: .ci-cslib
