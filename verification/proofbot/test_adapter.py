@@ -32,3 +32,13 @@ for wrong in [['root'], ['lemma'], ['lemma','root','unused']]:
     assert run(dict(update,dirty=wrong))==1
 assert run(incremental(ledger,['root'],['unused']))==0
 assert run(dict(update,edits=['root']))==1
+
+from adapter import optimize
+rules=[dict(id='shared',key='L',rank=0,cost=5,deps=[])]
+for k in ['A','B']:
+    rules.extend([dict(id=k+'direct',key=k,rank=1,cost=4,deps=[]),
+                  dict(id=k+'via',key=k,rank=1,cost=1,deps=['L'])])
+assert optimize(['A','B'],rules)==[7,['shared','Avia','Bvia']]
+assert optimize(['A'],rules)==[4,['Adirect']]
+assert optimize(['A'],[rules[2]]) is None
+assert optimize([],[])==[0,[]]

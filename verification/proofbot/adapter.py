@@ -45,3 +45,16 @@ def incremental(ledger, roots, edits):
         if r["key"] in edits or any(k in dirty for k in r["deps"]):
             dirty[r["key"]] = None
     return dict(result, edits=sorted(edits), dirty=list(dirty))
+
+
+def optimize(roots, rules):
+    """Exact small-instance planner. IDs identify derivations, keys identify claims."""
+    import subprocess
+    from pathlib import Path
+    result = subprocess.run(['lean','--run','Main.lean','optimize'],
+        cwd=Path(__file__).parent, input=json.dumps(dict(roots=roots,rules=rules))+'\n',
+        text=True,capture_output=True)
+    if result.returncode==1 and result.stdout.strip()=='UNSAT':
+        return None
+    result.check_returncode()
+    return json.loads(result.stdout)

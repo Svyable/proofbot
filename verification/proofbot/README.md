@@ -30,3 +30,13 @@ Slice.exact_impact identifies dirty membership with a path from a live edit, inc
 a zero-length path. This is structural invalidation. A cached claim still needs a
 validity argument for unchanged input and clean dependencies, as in Slice.rebuild.
 The checker cannot detect an edit omitted by the caller or verify external evidence.
+
+## Alternative derivations
+
+optimize(roots,rules) calls lean --run Main.lean optimize. Each rule has a unique
+id, a claim key, rank, deps and nonnegative integer cost. Different proofs can
+share a key. Use a zero-cost premise-free rule for a trusted cache entry.
+The result is [minimum cost, selected rule IDs] or None if infeasible. The
+objective counts a shared rule once across all roots. The selected proof still
+requires valid local implications. A zero-cost tie need not minimize rule count.
+The reference search enumerates sublists, so the CLI accepts at most 14 rules.

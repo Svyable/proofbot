@@ -16,8 +16,32 @@ structure Input where
   dirty? : Option (List String)
   deriving FromJson
 
-def main : IO UInt32 := do
+structure ProofRule where
+  key : String
+  rank : Nat
+  deps : List String
+  id : String
+  cost : Nat
+  deriving FromJson
+
+structure Query where
+  roots : List String
+  rules : List ProofRule
+  deriving FromJson
+
+def cheapestPlan (data : String) : IO UInt32 := do
+  let .ok (q : Query) := Json.parse data >>= fromJson? | return 2
+  let ids := q.rules.map ProofRule.id
+  if ids.length > 14 || ids.eraseDups.length != ids.length then return 2
+  let rs := q.rules.map fun r => Slice.Rule.mk r.id ⟨r.key,r.rank,r.deps⟩ r.cost
+  let some p := Slice.optimize rs q.roots | IO.println "UNSAT"; return 1
+  IO.println (toJson (Slice.price p, p.map Slice.Rule.id)).compress
+  return 0
+
+def main (args : List String) : IO UInt32 := do
   let data ← (← IO.getStdin).getLine
+  if args == ["optimize"] then return ← cheapestPlan data
+  if !args.isEmpty then return 2
   let .ok (q : Input) := Json.parse data >>= fromJson? | return 2
   let keys := q.rows.map Entry.key
   if keys.eraseDups.length != keys.length then return 2

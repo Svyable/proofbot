@@ -162,3 +162,112 @@ theorem rebuild {rows : List Row} {roots edits dirty : List String}
       (fun k hk hd => h (eq.mpr (.inr ⟨k,hk,hd⟩)))
 
 end Slice
+
+namespace Slice
+
+/-- Distinct derivations may establish the same key. Cache hits are zero-cost leaves. -/
+structure Rule where
+  id : String
+  row : Row
+  cost : Nat
+
+def price (plan : List Rule) := (plan.map Rule.cost).sum
+
+def validPlan (roots : List String) (plan : List Rule) := check (plan.map Rule.row) roots
+
+/-- Enumerate sublists, sharing one selected derivation across all consumers. -/
+def options : List Rule → List (List Rule)
+  | [] => [[]]
+  | r :: rs =>
+    let rest := options rs
+    rest ++ rest.map (r :: ·)
+
+theorem options_iff (rs plan : List Rule) :
+    plan ∈ options rs ↔ plan.Sublist rs := by
+  induction rs generalizing plan with
+  | nil => simp [options]
+  | cons r rs ih =>
+    simp only [options, List.mem_append, List.mem_map, ih]
+    constructor
+    · rintro (h | ⟨p,h,rfl⟩)
+      · exact h.cons r
+      · exact h.cons_cons r
+    · intro h
+      cases h with
+      | cons _ h => exact .inl h
+      | cons_cons _ h => exact .inr ⟨_,h,rfl⟩
+
+def cheapest : List (List Rule) → Option (List Rule)
+  | [] => none
+  | p :: ps =>
+    match cheapest ps with
+    | none => some p
+    | some q => if price p ≤ price q then some p else some q
+
+theorem cheapest_spec (ps : List (List Rule)) :
+    match cheapest ps with
+    | none => ps = []
+    | some p => p ∈ ps ∧ ∀ q ∈ ps, price p ≤ price q := by
+  induction ps with
+  | nil => rfl
+  | cons p ps ih =>
+    rw [cheapest]
+    cases h : cheapest ps with
+    | none =>
+      rw [h] at ih
+      change ps = [] at ih
+      subst ps
+      simp
+    | some q =>
+      rw [h] at ih
+      change q ∈ ps ∧ ∀ t ∈ ps, price q ≤ price t at ih
+      dsimp only
+      by_cases le : price p ≤ price q
+      · rw [ite_eq_left le]
+        exact ⟨List.mem_cons_self, fun t ht => by
+          rcases List.mem_cons.mp ht with rfl | hmem
+          · exact Nat.le_refl _
+          · exact Nat.le_trans le (ih.2 t hmem)⟩
+      · rw [ite_eq_right le]
+        exact ⟨List.mem_cons_of_mem _ ih.1, fun t ht => by
+          rcases List.mem_cons.mp ht with rfl | hmem
+          · omega
+          · exact ih.2 t hmem⟩
+
+def optimize (rs : List Rule) (roots : List String) :=
+  cheapest ((options rs).filter (validPlan roots))
+
+theorem optimum (rs : List Rule) (roots : List String) :
+    match optimize rs roots with
+    | none => ¬ ∃ p, p.Sublist rs ∧ validPlan roots p = true
+    | some p => p.Sublist rs ∧ validPlan roots p = true ∧
+        ∀ q, q.Sublist rs → validPlan roots q = true → price p ≤ price q := by
+  have h := cheapest_spec ((options rs).filter (validPlan roots))
+  unfold optimize
+  split <;> rename_i e <;> rw [e] at h
+  · rintro ⟨p,hp,ok⟩
+    have mem := List.mem_filter.mpr ⟨(options_iff rs p).mpr hp,ok⟩
+    rw [show (options rs).filter (validPlan roots) = [] from h] at mem
+    contradiction
+  · obtain ⟨mem,best⟩ := h
+    obtain ⟨sub,ok⟩ := List.mem_filter.mp mem
+    exact ⟨(options_iff _ _).mp sub,ok,fun q hq hv =>
+      best q (List.mem_filter.mpr ⟨(options_iff _ _).mpr hq,hv⟩)⟩
+
+end Slice
+
+namespace Slice
+
+/-- Only the selected derivations need local justifications, even for shared keys. -/
+theorem optimize_sound {rs roots p} (h : optimize rs roots = some p)
+    (claim : String → Prop)
+    (step : ∀ r ∈ p, (∀ k ∈ r.row.deps, claim k) → claim r.row.key) :
+    ∀ k ∈ roots, claim k := by
+  have best := optimum rs roots
+  rw [h] at best
+  apply sound best.2.1
+  intro row hr
+  obtain ⟨r,mem,rfl⟩ := List.mem_map.mp hr
+  exact step r mem
+
+end Slice
