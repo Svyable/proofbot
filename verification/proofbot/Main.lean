@@ -42,6 +42,7 @@ structure Incumbent where
   roots : List String
   rules : List ProofRule
   selected : List String
+  history? : Option Input
   deriving FromJson
 
 def certifyPrice (data : String) : IO UInt32 := do
@@ -49,13 +50,24 @@ def certifyPrice (data : String) : IO UInt32 := do
   let ids := q.rules.map ProofRule.id
   if ids.eraseDups.length != ids.length then return 2
   let rs := q.rules.map fun r => Slice.Rule.mk r.id ⟨r.key,r.rank,r.deps⟩ r.cost
-  if q.selected.isEmpty && !q.roots.isEmpty then
-    if Slice.beats q.roots (Slice.price rs + 1) [] rs then return 1
+  let mut cached : String → Bool := fun _ => false
+  if let some prev := q.history? then
+    let keys := prev.rows.map Entry.key
+    if keys.eraseDups.length != keys.length then return 2
+    let old := prev.rows.map fun r => Slice.Row.mk r.key r.rank r.deps
+    let dirty := prev.dirty?.getD []
+    if !(Slice.check old prev.roots && Slice.tight old prev.roots &&
+        Slice.audit old (prev.edits?.getD []) dirty) then return 1
+    cached := Slice.reuse old dirty
+  let roots := Slice.residual cached q.roots
+  let rs := rs.map (Slice.reduceRule cached)
+  if q.selected.isEmpty && !roots.isEmpty then
+    if Slice.beats roots (Slice.price rs + 1) [] rs then return 1
     IO.println "UNSAT"
     return 0
   let p := rs.filter fun r => q.selected.contains r.id
   if p.map Slice.Rule.id != q.selected then return 2
-  if !Slice.validPlan q.roots p || Slice.beats q.roots (Slice.price p) [] rs then return 1
+  if !Slice.validPlan roots p || Slice.beats roots (Slice.price p) [] rs then return 1
   IO.println (Slice.price p)
   return 0
 

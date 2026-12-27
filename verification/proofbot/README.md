@@ -52,3 +52,13 @@ derivation can satisfy several requests. The search remains exponential in
 the worst case. Use trusted inputs. For a missing plan the adapter requests
 Lean replay at one above the total
 menu cost. Slice.exhausted_iff proves this covers every sublist.
+
+## Incremental optimal repair
+
+Pass a previous incremental certificate as the optional third argument to
+branch_bound. The CLI checks the old ranked slice and edit propagation before
+removing unaffected keys from the requested roots and prerequisites. Unknown
+keys remain obligations. repair_iff preserves the strict improvement problem
+on original rule sublists. repair_sound requires valid evidence for every
+reused fact and every selected local implication. The caller must identify
+all edits and supply only current derivations, with stable claim IDs.

@@ -60,7 +60,7 @@ def optimize(roots, rules):
     return json.loads(result.stdout)
 
 
-def branch_bound(roots,rules):
+def branch_bound(roots,rules,history=None):
     """Find a candidate by depth first search, then check it with Main.lean bound."""
     import subprocess
     from pathlib import Path
@@ -69,6 +69,11 @@ def branch_bound(roots,rules):
         raise ValueError("ambiguous rule")
     if any(type(r['cost']) is not int or r['cost']<0 for r in rules):
         raise ValueError("nonnegative integer costs required")
+    original = dict(roots=roots,rules=rules,history=history)
+    if history is not None:
+        cache = {r['key'] for r in history['rows']} - set(history['dirty'])
+        roots = [k for k in roots if k not in cache]
+        rules = [dict(r,deps=[k for k in r['deps'] if k not in cache]) for r in rules]
     best = None
     cap = sum(r['cost'] for r in rules)+1
 
@@ -91,7 +96,7 @@ def branch_bound(roots,rules):
         visit(i+1,chosen+[rules[i]],cost+rules[i]['cost'])
 
     visit(0,[],0)
-    data = dict(roots=roots,rules=rules,selected=best or [])
+    data = dict(original,selected=best or [])
     p = subprocess.run(['lean','--run','Main.lean','bound'],cwd=Path(__file__).parent,
         text=True,capture_output=True,input=json.dumps(data)+'\n',check=True)
     if p.stdout.strip()=="UNSAT":

@@ -373,3 +373,57 @@ theorem exhausted_iff (roots : List String) (rs : List Rule) :
     exact h ⟨t,sub,ok⟩
 
 end Slice
+
+namespace Slice
+
+/-- Only old, unaffected facts are available for free. Unknown keys remain obligations. -/
+def reuse (old : List Row) (dirty : List String) (k : String) :=
+  old.any (fun r => r.key == k) && !dirty.contains k
+
+theorem reuse_iff {old roots edits dirty} (valid : check old roots = true)
+    (ok : audit old edits dirty = true) (k : String) :
+    reuse old dirty k = true ↔ (∃ r ∈ old, r.key = k) ∧ ¬ Impact old edits k := by
+  simp [reuse, ← exact_impact valid ok]
+
+def residual (cached : String → Bool) (ks : List String) := ks.filter fun k => !cached k
+
+def reduceRule (cached : String → Bool) (r : Rule) : Rule :=
+  {r with row := {r.row with deps := residual cached r.row.deps}}
+
+theorem repair_price (cached : String → Bool) (p : List Rule) :
+    price (p.map (reduceRule cached)) = price p := by
+  simp [price,List.map_map,Function.comp_def,reduceRule]
+
+/-- A selected residual plan needs evidence for cache hits and for its original rules. -/
+theorem repair_sound {cached roots} {p : List Rule}
+    (ok : validPlan (residual cached roots) (p.map (reduceRule cached)) = true)
+    (claim : String → Prop) (hit : ∀ k, cached k = true → claim k)
+    (step : ∀ r ∈ p, (∀ k ∈ r.row.deps, claim k) → claim r.row.key) :
+    ∀ k ∈ roots, claim k := by
+  have resolve (ks : List String) (h : ∀ k ∈ residual cached ks, claim k) :
+      ∀ k ∈ ks, claim k := by
+    intro k hk
+    cases e : cached k with
+    | true => exact hit k e
+    | false => exact h k (List.mem_filter.mpr ⟨hk,by simp [e]⟩)
+  apply resolve
+  apply sound ok
+  intro u hu
+  obtain ⟨r,hr,rfl⟩ := List.mem_map.mp hu
+  obtain ⟨v,hv,rfl⟩ := List.mem_map.mp hr
+  exact fun deps => step v hv (resolve _ deps)
+
+/-- Pruning cached premises preserves the exact improvement problem on original rule IDs. -/
+theorem repair_iff (cached : String → Bool) (roots : List String) (rs : List Rule) (cap : Nat) :
+    beats (residual cached roots) cap [] (rs.map (reduceRule cached)) = true ↔
+      ∃ p, p.Sublist rs ∧ validPlan (residual cached roots) (p.map (reduceRule cached)) = true ∧
+        price p < cap := by
+  rw [beats_iff]
+  constructor
+  · rintro ⟨t,sub,ok,lt⟩
+    obtain ⟨p,hp,rfl⟩ := List.sublist_map_iff.mp sub
+    exact ⟨p,hp,ok,by simpa [repair_price] using lt⟩
+  · rintro ⟨p,hp,ok,lt⟩
+    exact ⟨_,hp.map _,ok,by simpa [repair_price] using lt⟩
+
+end Slice

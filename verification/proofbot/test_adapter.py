@@ -54,3 +54,15 @@ assert subprocess.run(['lean','--run','Main.lean','bound'],
 assert branch_bound([],rules)==[0,[]]
 assert subprocess.run(['lean','--run','Main.lean','bound'],
     input=json.dumps(dict(p,selected=[]))+'\n',text=True).returncode==1
+
+repair_rules=[dict(id='via',key='root',deps=['lemma'],rank=1,cost=1),
+              dict(id='direct',key='root',deps=[],rank=0,cost=4)]
+def repair(edits):
+    return branch_bound(['root'],repair_rules,incremental(ledger,['root'],edits))
+assert repair([])==[0,[]]
+assert repair(['root'])==[1,['via']]
+assert repair(['lemma'])==[4,['direct']]
+assert branch_bound(['unknown'],[],update) is None
+try: branch_bound(['root'],repair_rules,dict(update,dirty=[]))
+except subprocess.CalledProcessError: pass
+else: raise AssertionError('forged cache accepted')
