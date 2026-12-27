@@ -11,3 +11,12 @@ a claim's truth, evidence status, schema validity, or integrity of extraction fr
 Apply the original evidence rules to every retained row. The soundness theorem assumes a
 valid local proof at each retained row. Adapter.lean derives CSLib strong normalization
 for the retained dependency graph under unique keys.
+
+## Least closed slice
+
+The CLI also checks Slice.tight. Every retained non-root must be used by a
+strictly higher-ranked row. Slice.tight_iff proves this equivalent to membership
+of every row in every root-containing set closed under ranked dependencies.
+With unique keys and Slice.check, this is exactly the least dependency closure.
+An extra isolated lemma now fails even if it is true. This is minimality for
+the supplied dependencies. A different proof could need fewer dependencies.

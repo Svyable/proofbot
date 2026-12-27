@@ -19,3 +19,8 @@ except ValueError:
     pass
 else:
     raise AssertionError('reachable cycle')
+good = certificate(ledger,['root'])
+padded = dict(roots=['root'], rows=good['rows']+[dict(key='junk',rank=0,deps=[])])
+assert run(padded)==1
+assert run(dict(roots=[], rows=[]))==0
+assert run(dict(roots=['root','junk'], rows=padded['rows']))==0

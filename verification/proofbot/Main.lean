@@ -19,6 +19,7 @@ def main : IO UInt32 := do
   let .ok (q : Input) := Json.parse data >>= fromJson? | return 2
   let keys := q.rows.map Entry.key
   if keys.eraseDups.length != keys.length then return 2
-  let ok := Slice.check (q.rows.map fun r => ⟨r.key, r.rank, r.deps⟩) q.roots
+  let rows := (q.rows.map fun r => ⟨r.key, r.rank, r.deps⟩)
+  let ok := Slice.check rows q.roots && Slice.tight rows q.roots
   IO.println (if ok then "PASS" else "FAIL")
   return if ok then 0 else 1
