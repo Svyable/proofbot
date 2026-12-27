@@ -42,3 +42,12 @@ assert optimize(['A','B'],rules)==[7,['shared','Avia','Bvia']]
 assert optimize(['A'],rules)==[4,['Adirect']]
 assert optimize(['A'],[rules[2]]) is None
 assert optimize([],[])==[0,[]]
+
+from adapter import branch_bound
+assert branch_bound(['A','B'],rules)==[7,['shared','Avia','Bvia']]
+assert branch_bound(['A'],[rules[2]]) is None
+assert branch_bound(['B'],rules+[dict(id=str(i),key='unused',rank=0,deps=[],cost=10)
+                                 for i in range(24)])==[4,['Bdirect']]
+p = dict(roots=['A','B'],rules=rules,selected=['Adirect','Bdirect'])
+assert subprocess.run(['lean','--run','Main.lean','bound'],
+    text=True,input=json.dumps(p)+'\n').returncode==1

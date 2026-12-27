@@ -271,3 +271,81 @@ theorem optimize_sound {rs roots p} (h : optimize rs roots = some p)
   exact step r mem
 
 end Slice
+
+namespace Slice
+
+def needed (roots : List String) (chosen : List Rule) :=
+  roots ++ chosen.flatMap (fun r => r.row.deps)
+
+/-- Each uncovered obligation must have a supplier within the residual budget.
+This takes a maximum of individual lower bounds, so sharing is never charged twice. -/
+def possible (roots : List String) (cap : Nat) (chosen rest : List Rule) : Bool :=
+  decide (price chosen < cap) && (needed roots chosen).all fun k =>
+    chosen.any (fun r => r.row.key == k) ||
+    rest.any (fun r => r.row.key == k && decide (price chosen + r.cost < cap))
+
+theorem member_cost {r : Rule} {rs : List Rule} (hr : r ∈ rs) : r.cost ≤ price rs := by
+  induction rs with
+  | nil => contradiction
+  | cons x xs ih =>
+    have eq : price (x::xs) = x.cost + price xs := by simp [price]
+    rw [eq]
+    rcases List.mem_cons.mp hr with rfl | h
+    · omega
+    · have := ih h; omega
+
+theorem possible_of_plan {roots cap chosen rest tail} (sub : List.Sublist tail rest)
+    (ok : validPlan roots (chosen ++ tail) = true) (lt : price (chosen ++ tail) < cap) :
+    possible roots cap chosen rest = true := by
+  have eq : price (chosen ++ tail) = price chosen + price tail := by simp [price]
+  obtain ⟨base,step⟩ := (check_iff _ _).mp ok
+  simp only [possible, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true,
+    Bool.or_eq_true, List.any_eq_true, beq_iff_eq]
+  refine ⟨by omega, ?_⟩
+  intro k hk
+  have key : ∃ u ∈ (chosen ++ tail).map Rule.row, u.key = k := by
+    rcases List.mem_append.mp hk with root | dep
+    · exact base k root
+    · obtain ⟨r,hr,hk'⟩ := List.mem_flatMap.mp dep
+      obtain ⟨u,hu,he,_⟩ := step r.row
+        (List.mem_map_of_mem (List.mem_append_left tail hr)) k hk'
+      exact ⟨u,hu,he⟩
+  obtain ⟨u,hu,he⟩ := key
+  obtain ⟨r,hr,rfl⟩ := List.mem_map.mp hu
+  rcases List.mem_append.mp hr with old | new
+  · exact .inl ⟨r,old,he⟩
+  · have := member_cost new
+    exact .inr ⟨r,sub.subset new,he,by omega⟩
+
+/-- Strict improvement oracle with an incumbent price. -/
+def beats (roots : List String) (cap : Nat) : List Rule → List Rule → Bool
+  | chosen, [] => decide (price chosen < cap) && validPlan roots chosen
+  | chosen, r::rs => possible roots cap chosen (r::rs) &&
+    (beats roots cap chosen rs || beats roots cap (chosen ++ [r]) rs)
+
+theorem beats_iff (roots : List String) (cap : Nat) (chosen rs : List Rule) :
+    beats roots cap chosen rs = true ↔ ∃ t, t.Sublist rs ∧
+      validPlan roots (chosen ++ t) = true ∧ price (chosen ++ t) < cap := by
+  induction rs generalizing chosen with
+  | nil => simp [beats, and_comm]
+  | cons r rs ih =>
+    rw [beats,Bool.and_eq_true,Bool.or_eq_true,ih,ih]
+    constructor
+    · rintro ⟨_, (⟨t,h,ok,lt⟩ | ⟨t,h,ok,lt⟩)⟩
+      · exact ⟨t,h.cons r,ok,lt⟩
+      · exact ⟨r::t,h.cons_cons r,by simpa using ok,by simpa using lt⟩
+    · rintro ⟨t,h,ok,lt⟩
+      refine ⟨possible_of_plan h ok lt, ?_⟩
+      cases h with
+      | cons _ h => exact .inl ⟨_,h,ok,lt⟩
+      | cons_cons _ h => exact .inr ⟨_,h,by simpa using ok,by simpa using lt⟩
+
+theorem no_better {roots rs p} (h : beats roots (price p) [] rs = false) :
+    ∀ t, t.Sublist rs → validPlan roots t = true → price p ≤ price t := by
+  intro t sub ok
+  apply Nat.le_of_not_lt
+  intro lt
+  have := (beats_iff roots (price p) [] rs).mpr ⟨t,sub,ok,lt⟩
+  simp [h] at this
+
+end Slice

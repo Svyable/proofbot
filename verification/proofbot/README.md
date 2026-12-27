@@ -40,3 +40,13 @@ The result is [minimum cost, selected rule IDs] or None if infeasible. The
 objective counts a shared rule once across all roots. The selected proof still
 requires valid local implications. A zero-cost tie need not minimize rule count.
 The reference search enumerates sublists, so the CLI accepts at most 14 rules.
+
+## Branch and bound
+
+branch_bound(roots,rules) maintains a decreasing incumbent price. The bound
+command validates the selected IDs in menu order and independently searches
+for any strictly cheaper valid sublist. Slice.beats_iff proves the pruned
+search is exact. Missing roots and dependencies must each have an affordable
+supplier. Costs of those suppliers are never blindly added because a single
+derivation can satisfy several requests. The search remains exponential in
+the worst case. Use trusted inputs. A Python None result is not a certificate.

@@ -38,8 +38,26 @@ def cheapestPlan (data : String) : IO UInt32 := do
   IO.println (toJson (Slice.price p, p.map Slice.Rule.id)).compress
   return 0
 
+structure Incumbent where
+  roots : List String
+  rules : List ProofRule
+  selected : List String
+  deriving FromJson
+
+def certifyPrice (data : String) : IO UInt32 := do
+  let .ok (q : Incumbent) := Json.parse data >>= fromJson? | return 2
+  let ids := q.rules.map ProofRule.id
+  if ids.eraseDups.length != ids.length then return 2
+  let rs := q.rules.map fun r => Slice.Rule.mk r.id ⟨r.key,r.rank,r.deps⟩ r.cost
+  let p := rs.filter fun r => q.selected.contains r.id
+  if p.map Slice.Rule.id != q.selected then return 2
+  if !Slice.validPlan q.roots p || Slice.beats q.roots (Slice.price p) [] rs then return 1
+  IO.println (Slice.price p)
+  return 0
+
 def main (args : List String) : IO UInt32 := do
   let data ← (← IO.getStdin).getLine
+  if args == ["bound"] then return ← certifyPrice data
   if args == ["optimize"] then return ← cheapestPlan data
   if !args.isEmpty then return 2
   let .ok (q : Input) := Json.parse data >>= fromJson? | return 2

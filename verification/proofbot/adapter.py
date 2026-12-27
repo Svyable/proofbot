@@ -58,3 +58,42 @@ def optimize(roots, rules):
         return None
     result.check_returncode()
     return json.loads(result.stdout)
+
+
+def branch_bound(roots,rules):
+    """Find a candidate by depth first search, then check it with Main.lean bound."""
+    import subprocess
+    from pathlib import Path
+    roots,rules = list(roots),list(rules)
+    if len({r['id'] for r in rules})!=len(rules):
+        raise ValueError("ambiguous rule")
+    if any(type(r['cost']) is not int or r['cost']<0 for r in rules):
+        raise ValueError("nonnegative integer costs required")
+    best = None
+    cap = sum(r['cost'] for r in rules)+1
+
+    def visit(i,chosen,cost):
+        nonlocal best,cap
+        if cost>=cap:
+            return
+        todo = [(k,None) for k in roots]
+        todo.extend((k,r['rank']) for r in chosen for k in r['deps'])
+        def covers(r,k,t):
+            return r['key']==k and (t is None or r['rank']<t)
+        missing = [(k,t) for k,t in todo if not any(covers(r,k,t) for r in chosen)]
+        if not missing:
+            cap,best = cost,[r['id'] for r in chosen]
+            return
+        if any(not any(covers(r,k,t) and cost+r['cost']<cap for r in rules[i:])
+               for k,t in missing):
+            return
+        visit(i+1,chosen,cost)
+        visit(i+1,chosen+[rules[i]],cost+rules[i]['cost'])
+
+    visit(0,[],0)
+    if best is None:
+        return None
+    data = dict(roots=roots,rules=rules,selected=best)
+    p = subprocess.run(['lean','--run','Main.lean','bound'],cwd=Path(__file__).parent,
+        text=True,capture_output=True,input=json.dumps(data)+'\n',check=True)
+    return [int(p.stdout),best]
