@@ -1,0 +1,46 @@
+name: Verify proofbot certificates
+on:
+  push:
+    branches: ['lean/proofbot-certificates']
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: leanprover/cslib
+          ref: 2fd7d7788ee10402f3598be5e1a4254e8b5dbee2
+          path: .ci-cslib
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: .ci-cslib
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+      - name: Build CSLib dependency
+        working-directory: .ci-cslib
+        run: |
+          lake exe cache get Mathlib/Data/Set/Card.lean Mathlib/Order/WellFounded.lean Mathlib/Tactic/Linter/Style.lean Mathlib/Tactic/Common.lean Mathlib/Tactic/Lemma.lean Mathlib/Tactic/TypeStar.lean
+          lake build Cslib.Foundations.Relation.Termination
+      - name: Test implementation and replay checked declarations
+        working-directory: .ci-cslib
+        run: |
+          set -euo pipefail
+          dest="$GITHUB_WORKSPACE/verification/proofbot"
+          cp "$dest"/*.lean "$dest"/*.py .
+          export LEAN_PATH="$PWD"
+          lake env lean -o Slice.olean Slice.lean
+          lake env lean -o Adapter.olean Adapter.lean
+          lake env python3 test_adapter.py
+          lake env leanexport Adapter -- Slice.check_iff Slice.sound Slice.witnesses Slice.terminating > /tmp/proofs.export
+          lake env leanchecker --silent --from-export /tmp/proofs.export
+          lake check --from-export /tmp/proofs.export

@@ -1,0 +1,13 @@
+# Dependency certificate
+
+Run python3 adapter.py ROOT ... on a schema-validated claim ledger on stdin. It emits
+one JSON line for lean --run Main.lean with Slice.olean on LEAN_PATH. Exit codes 0, 1
+and 2 mean structural success, failed dependency checks and malformed checker input.
+The adapter rejects duplicate IDs, missing live dependencies and live cycles. It preserves
+status and tags for review. The Lean checker inspects IDs, roots, ranks and dependencies.
+
+A pass only certifies closure and rank decrease on the supplied slice. It cannot establish
+a claim's truth, evidence status, schema validity, or integrity of extraction from prose.
+Apply the original evidence rules to every retained row. The soundness theorem assumes a
+valid local proof at each retained row. Adapter.lean derives CSLib strong normalization
+for the retained dependency graph under unique keys.

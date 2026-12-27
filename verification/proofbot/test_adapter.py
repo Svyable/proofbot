@@ -1,0 +1,21 @@
+from adapter import certificate
+import json, subprocess
+ledger = dict(schema_version='1.0', claims=[
+    dict(id='root',status='DERIVED',depends_on=['lemma']),
+    dict(id='lemma',status='COND-OAI381',tags=['COND-OAI381']),
+    dict(id='unused',status='UNVERIFIED',depends_on=['unused'])])
+c = certificate(ledger,['root'])
+assert len(c['rows']) == 2 and c['rows'][0]['status']=='COND-OAI381'
+def run(data):
+    return subprocess.run(['lean','--run','Main.lean'],input=json.dumps(data)+'\n',text=True).returncode
+assert run(c)==0
+assert run(dict(roots=['missing'], rows=c['rows']))==1
+assert run(dict(roots=['root'],rows=c['rows']*2))==2
+c['rows'][1]['rank']=0
+assert run(c)==1
+try:
+    certificate(ledger,['unused'])
+except ValueError:
+    pass
+else:
+    raise AssertionError('reachable cycle')

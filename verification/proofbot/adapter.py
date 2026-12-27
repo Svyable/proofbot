@@ -1,0 +1,32 @@
+"""Extract the reachable dependency slice of a ProofBot 1.0 ledger. Never upgrades evidence."""
+import json
+from graphlib import TopologicalSorter
+
+def certificate(ledger, roots):
+    if ledger["schema_version"] != "1.0" or not roots:
+        raise ValueError("expected a 1.0 ledger and at least one root")
+    table = {}
+    for row in ledger["claims"]:
+        key = row["id"]
+        if not isinstance(key, str) or not key or key in table:
+            raise ValueError("missing or ambiguous claim id")
+        table[key] = row
+    graph, todo = {}, list(roots)
+    while todo:
+        key = todo.pop()
+        if key in graph:
+            continue
+        row = table[key]
+        deps = row.get("depends_on", [])
+        if not isinstance(deps, list) or any(not isinstance(d, str) for d in deps):
+            raise ValueError("invalid prerequisites")
+        graph[key] = deps
+        todo.extend(deps)
+    rows = [dict(key=k, rank=i, deps=graph[k], status=table[k]["status"],
+                 tags=table[k].get("tags", []))
+            for i,k in enumerate(TopologicalSorter(graph).static_order())]
+    return dict(roots=list(roots), rows=rows)
+
+if __name__ == "__main__":
+    import sys
+    print(json.dumps(certificate(json.load(sys.stdin), sys.argv[1:])))
