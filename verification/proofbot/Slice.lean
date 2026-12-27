@@ -349,3 +349,27 @@ theorem no_better {roots rs p} (h : beats roots (price p) [] rs = false) :
   simp [h] at this
 
 end Slice
+
+namespace Slice
+
+theorem price_sublist {p rs : List Rule} (sub : p.Sublist rs) : price p ≤ price rs := by
+  induction sub with
+  | slnil => exact Nat.le_refl _
+  | cons x _ ih =>
+    simp only [price,List.map_cons,List.sum_cons] at *
+    omega
+  | cons_cons x _ ih =>
+    simp only [price,List.map_cons,List.sum_cons] at *
+    omega
+
+/-- A strict cap above the whole menu cannot exclude a possible derivation. -/
+theorem exhausted_iff (roots : List String) (rs : List Rule) :
+    beats roots (price rs + 1) [] rs = false ↔ ¬ ∃ t, t.Sublist rs ∧ validPlan roots t = true := by
+  rw [Bool.eq_false_iff, ne_eq, beats_iff]
+  constructor
+  · rintro h ⟨t,sub,ok⟩
+    exact h ⟨t,sub,ok,Nat.lt_succ_of_le (price_sublist sub)⟩
+  · rintro h ⟨t,sub,ok,_⟩
+    exact h ⟨t,sub,ok⟩
+
+end Slice

@@ -49,4 +49,6 @@ for any strictly cheaper valid sublist. Slice.beats_iff proves the pruned
 search is exact. Missing roots and dependencies must each have an affordable
 supplier. Costs of those suppliers are never blindly added because a single
 derivation can satisfy several requests. The search remains exponential in
-the worst case. Use trusted inputs. A Python None result is not a certificate.
+the worst case. Use trusted inputs. For a missing plan the adapter requests
+Lean replay at one above the total
+menu cost. Slice.exhausted_iff proves this covers every sublist.

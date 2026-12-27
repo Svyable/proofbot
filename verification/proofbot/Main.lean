@@ -49,6 +49,10 @@ def certifyPrice (data : String) : IO UInt32 := do
   let ids := q.rules.map ProofRule.id
   if ids.eraseDups.length != ids.length then return 2
   let rs := q.rules.map fun r => Slice.Rule.mk r.id ⟨r.key,r.rank,r.deps⟩ r.cost
+  if q.selected.isEmpty && !q.roots.isEmpty then
+    if Slice.beats q.roots (Slice.price rs + 1) [] rs then return 1
+    IO.println "UNSAT"
+    return 0
   let p := rs.filter fun r => q.selected.contains r.id
   if p.map Slice.Rule.id != q.selected then return 2
   if !Slice.validPlan q.roots p || Slice.beats q.roots (Slice.price p) [] rs then return 1

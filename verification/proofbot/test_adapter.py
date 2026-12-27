@@ -51,3 +51,6 @@ assert branch_bound(['B'],rules+[dict(id=str(i),key='unused',rank=0,deps=[],cost
 p = dict(roots=['A','B'],rules=rules,selected=['Adirect','Bdirect'])
 assert subprocess.run(['lean','--run','Main.lean','bound'],
     text=True,input=json.dumps(p)+'\n').returncode==1
+assert branch_bound([],rules)==[0,[]]
+assert subprocess.run(['lean','--run','Main.lean','bound'],
+    input=json.dumps(dict(p,selected=[]))+'\n',text=True).returncode==1

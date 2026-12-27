@@ -91,9 +91,9 @@ def branch_bound(roots,rules):
         visit(i+1,chosen+[rules[i]],cost+rules[i]['cost'])
 
     visit(0,[],0)
-    if best is None:
-        return None
-    data = dict(roots=roots,rules=rules,selected=best)
+    data = dict(roots=roots,rules=rules,selected=best or [])
     p = subprocess.run(['lean','--run','Main.lean','bound'],cwd=Path(__file__).parent,
         text=True,capture_output=True,input=json.dumps(data)+'\n',check=True)
+    if p.stdout.strip()=="UNSAT":
+        return None
     return [int(p.stdout),best]
